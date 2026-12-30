@@ -138,3 +138,8 @@
 | 85 | Pottery decoration in the Kassite period at Qal’at al-Bahrain | Kassites | https://en.wikipedia.org/wiki/Kassites | CC BY-SA | Wikipedia | | | | /Volumes/LaCie/devin-harvest/bahrain/sources/gap-85-kassites-kassite-pottery-qalat-al-bahrain.md |
 | 86 | Stone carving on Tylos commemorative monuments | Bahrain National Museum | https://en.wikipedia.org/wiki/Bahrain_National_Museum | CC BY-SA | Wikipedia | | | | /Volumes/LaCie/devin-harvest/bahrain/sources/gap-86-bahrain-national-museum-tylos-stone-carving.md |
 | 87 | Palm leaf basket weaving in Karbabad | Not found | Not found (hosts checked: en.wikipedia.org, ar.wikipedia.org, archive.org) | Not found | | | | |
+
+## Gap-fill subjects 88-90
+| 88 | Kuraar embroidery in Muharraq | Kurar (embroidery) | https://en.wikipedia.org/wiki/Kurar_(embroidery) | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-88-kurar-embroidery-muharraq.md |
+| 89 | Contemporary printmaking and art education in Bahrain | Bahraini art | https://en.wikipedia.org/wiki/Bahraini_art | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-89-bahraini-art-contemporary-printmaking.md |
+| 90 | Irrigation turns in the date gardens of Budaiya | Budaiya | https://en.wikipedia.org/wiki/Budaiya | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-90-budaiya-date-gardens-irrigation.md |
