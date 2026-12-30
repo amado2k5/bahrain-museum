@@ -22,7 +22,7 @@
 | 12 | Characene and Parthian connections with Tylos | https://en.wikipedia.org/wiki/Tylos | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-12-tylos-charcene-parthian.md |
 | 13 | Sasanian administration and Christian communities | Bahrain | https://en.wikipedia.org/wiki/Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-13-sasanian-administration-christian-communities.md |
 | 14 | Safavid governors and local intermediaries | Safavid Bahrain | https://en.wikipedia.org/wiki/Safavid_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-14-safavid-governors-local-intermediaries.md |
-| 15 | Omani expeditions and authority on the islands | Bahrain | https://en.wikipedia.org/wiki/Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-15-omani-expeditions-authority-islands.md |
+| 15 | Omani expeditions and authority on the islands | Oman | https://fr.wikipedia.org/wiki/Oman | CC BY-SA | Wikipedia | | | | sources/gap-15-omani-expeditions-authority-islands.md |
 | 16 | Nasr Al Madhkur and links to Bushehr | Bushehr | https://en.wikipedia.org/wiki/Bushehr | CC BY-SA | Wikipedia | | | | sources/gap-16-nasr-al-madhkur-bushehr.md |
 | 17 | Yagli-El and the royal inscriptions of Dilmun | Yagli-El | https://en.wikipedia.org/wiki/Yagli-El | CC BY-SA | Wikipedia | | | | sources/gap-17-yagli-el-dilmun.md |
 | 18 | Rimum and the debate over Dilmun royal lineages | Agarum (toponym) | https://en.wikipedia.org/wiki/Agarum%20(toponym) | CC BY-SA | Wikipedia | | | | sources/gap-18-rimum-agarum-dilmun.md |
@@ -33,12 +33,12 @@
 ## Gap-fill subjects 22-24
 | 22 | Yusuf al-Bahrani and networks of religious scholarship | Yusuf al-Bahrani | https://en.wikipedia.org/wiki/Yusuf_al-Bahrani | CC BY-SA | Wikipedia | | | | sources/gap-22-yusuf-al-bahrani-religious-scholarship.md |
 | 23 | Ahmad al-Fatih and accounts of the transfer of power | Bahrain and its Dependencies | https://en.wikipedia.org/wiki/Bahrain_and_its_Dependencies | CC BY-SA | Wikipedia | | | | sources/gap-23-ahmad-al-fatih-transfer-of-power.md |
-| 24 | Salman bin Ahmad and governance from Riffa | Bahrain and its Dependencies | https://en.wikipedia.org/wiki/Bahrain_and_its_Dependencies | CC BY-SA | Wikipedia | | | | sources/gap-24-salman-bin-ahmad-riffa-governance.md |
+| 24 | Salman bin Ahmad and governance from Riffa | Bahreïn | https://fr.wikipedia.org/wiki/Bahreïn | CC BY-SA | Wikipedia | | | | sources/gap-24-salman-bin-ahmad-riffa-governance.md |
 
 ## Gap-fill subjects 25-27
 | 25 | Abdullah bin Ahmad and succession disputes | Abdullah bin Ahmad Al Khalifa | https://en.wikipedia.org/wiki/Abdullah_bin_Ahmad_Al_Khalifa | CC BY-SA | Wikipedia | | | | sources/gap-25-abdullah-bin-ahmad-succession-disputes.md |
 | 26 | Abdulrahman Al Bakir and nationalist politics | National Union Committee | https://en.wikipedia.org/wiki/National_Union_Committee | CC BY-SA | Wikipedia | | | | sources/gap-26-abdulrahman-al-bakir-nationalist-politics.md |
-| 27 | Abdulaziz Al Shamlan and constitutional demands | National Union Committee | https://en.wikipedia.org/wiki/National_Union_Committee | CC BY-SA | Wikipedia | | | | sources/gap-27-abdulaziz-al-shamlan-constitutional-demands.md |
+| 27 | Abdulaziz Al Shamlan and constitutional demands | Histoire de Bahreïn | https://fr.wikipedia.org/wiki/Histoire_de_Bahreïn | CC BY-SA | Wikipedia | | | | sources/gap-27-abdulaziz-al-shamlan-constitutional-demands.md |
 ## Gap-fill subjects 28-30
 | 28 | Not found (searches exhausted) | | | | | | | | |
 | 29 | Haya Al Khalifa and international diplomacy | Haya Rashed Al-Khalifa | https://en.wikipedia.org/wiki/Haya_Rashed_Al-Khalifa | CC BY-SA | Wikipedia | | | | sources/gap-29-haya-al-khalifa-international-diplomacy.md |
@@ -56,11 +56,16 @@
 | 36 | Dismissals and reinstatement of workers after the protests | 2011 Bahraini uprising | https://en.wikipedia.org/wiki/2011%20Bahraini%20uprising | CC BY-SA | Wikipedia | | | | sources/gap-36-dismissals-reinstatement-workers.md |
 
 ## Gap-fill subjects 37-39
-| 37 | Seasonal fishing communities in prehistoric Bahrain | Dilmun | https://en.wikipedia.org/wiki/Dilmun | CC BY-SA | Wikipedia | | | | sources/gap-37-seasonal-fishing-communities-prehistoric-bahrain.md |
+| 37 | Seasonal fishing communities in prehistoric Bahrain | Dilmun | https://fr.wikipedia.org/wiki/Dilmun | CC BY-SA | Wikipedia | | | | sources/gap-37-seasonal-fishing-communities-prehistoric-bahrain.md |
 | 38 | Merchants and craftspeople at Qal'at al-Bahrain | Qal'at al-Bahrain | https://en.wikipedia.org/wiki/Qal%27at_al-Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-38-merchants-craftspeople-qal-at-al-bahrain.md |
 | 39 | Inhabitants of early Islamic Bilad al-Qadim | Not found | Not found | Not found | | | | |
 
 ## Gap-fill subjects 40-42
-| 40 | Bahrani village communities in the northern date gardens | Bahrain | https://en.wikipedia.org/wiki/Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-40-bahrain.md |
+| 40 | Bahrani village communities in the northern date gardens | البحرين | https://ar.wikipedia.org/wiki/البحرين | CC BY-SA | Wikipedia | | | | sources/gap-40-bahrain.md |
 | 41 | Utub family networks in Muharraq and Zubara | Bani_Utbah | https://en.wikipedia.org/wiki/Bani_Utbah | CC BY-SA | Wikipedia | | | | sources/gap-41-bani-utbah.md |
 | 42 | Huwala migration across the Gulf and family memory in Bahrain | Huwala_people | https://en.wikipedia.org/wiki/Huwala_people | CC BY-SA | Wikipedia | | | | sources/gap-42-huwala-people.md |
+
+## Gap-fill subjects 43-45
+| 43 | Ajam neighbourhoods and trading families in Manama | Ajam of Bahrain | https://en.wikipedia.org/wiki/Ajam_of_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-43-ajam-neighbourhoods-trading-families-manama.md |
+| 44 | People of African descent in Bahrainâs diving ports | Afro-Arabes | https://fr.wikipedia.org/wiki/Afro-Arabes | CC BY-SA | Wikipedia | | | | sources/gap-44-people-african-descent-bahrain-diving-ports.md |
+| 45 | Baloch settlement and employment in Bahrain | Baloutche | https://fr.wikipedia.org/wiki/Baloutche | CC BY-SA | Wikipedia | | | | sources/gap-45-baloch-settlement-employment-bahrain.md |
