@@ -114,3 +114,8 @@
 | 70 | Shia scholarly networks linking Bahrain and Najaf | Najaf | https://en.wikipedia.org/wiki/Najaf | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-70-najaf.md |
 | 71 | Jaafari endowments and village land records in Bahrain | Ja'fari school | https://en.wikipedia.org/wiki/Ja'fari_school | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-71-ja-fari-school.md |
 | 72 | Shia mourning processions and assembly halls in Manama | Ashura | https://en.wikipedia.org/wiki/Ashura | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-72-ashura.md |
+
+## Gap-fill subjects 73-75
+| 73 | Bahraini Shia pilgrimage travel to Karbala | Karbala | https://en.wikipedia.org/wiki/Karbala | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-73-bahraini-shia-pilgrimage-travel-to-karbala.md |
+| 74 | Greek inscriptions from the Tylos period in Bahrain | تيلوس | https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D9%84%D9%88%D8%B3 | CC BY-SA (Wikipedia text) | ar.wikipedia.org | | | | sources/gap-74-greek-inscriptions-from-the-tylos-period-in-bahrain.md |
+| 75 | Evidence for Syriac writing in early Christian Bahrain | Syriac Christianity | https://en.wikipedia.org/wiki/Syriac_Christianity | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-75-evidence-for-syriac-writing-in-early-christian-bahrain.md |
