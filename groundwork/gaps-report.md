@@ -168,3 +168,8 @@
 | 103 | Women’s collective work in Muharraq embroidery circles | Kurar | https://pl.wikipedia.org/wiki/Kurar | CC BY-SA | pl.wikipedia.org | | | | sources/gap-103-kurar-embroidery-muharraq.md |
 | 104 | Women as founders of charitable endowments in Bahrain | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
 | 105 | Women teaching in neighbourhood kuttab schools | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
+
+## Gap-fill subjects 106-108
+| 106 | Girls' early formal education in Muharraq | Education in Bahrain | https://en.wikipedia.org/wiki/Education_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-106-girls-education-muharraq.md |
+| 107 | Midwives and changing childbirth practices in Bahrain | Naeema al-Gasseer | https://en.wikipedia.org/wiki/Naeema_al-Gasseer | CC BY-SA | Wikipedia | | | | sources/gap-107-midwives-childbirth-bahrain.md |
+| 108 | Bahraini nurses and training at the mission hospital | Healthcare in Bahrain | https://en.wikipedia.org/wiki/Healthcare_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-108-nurses-mission-hospital.md |
