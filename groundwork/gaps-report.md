@@ -26,3 +26,6 @@
 | 16 | Nasr Al Madhkur and links to Bushehr | Bushehr | https://en.wikipedia.org/wiki/Bushehr | CC BY-SA | Wikipedia | | | | sources/gap-16-nasr-al-madhkur-bushehr.md |
 | 17 | Yagli-El and the royal inscriptions of Dilmun | Yagli-El | https://en.wikipedia.org/wiki/Yagli-El | CC BY-SA | Wikipedia | | | | sources/gap-17-yagli-el-dilmun.md |
 | 18 | Rimum and the debate over Dilmun royal lineages | Agarum (toponym) | https://en.wikipedia.org/wiki/Agarum%20(toponym) | CC BY-SA | Wikipedia | | | | sources/gap-18-rimum-agarum-dilmun.md |
+| 19 | Abu Said al-Jannabi and eastern Arabian power | Abu Sa'id al-Jannabi | https://en.wikipedia.org/wiki/Abu_Sa'id_al-Jannabi | CC BY-SA | Wikipedia | | | | sources/gap-19-abu-said-al-jannabi-eastern-arabian-power.md |
+| 20 | Abdullah ibn Ali al-Uyuni and the end of Qarmatian rule | Uyunid dynasty | https://en.wikipedia.org/wiki/Uyunid_dynasty | CC BY-SA | Wikipedia | | | | sources/gap-20-abdullah-ibn-ali-al-uyuni-end-qarmatian-rule.md |
+| 21 | Muqrin ibn Zamil and the defence of Bahrain | Muqrin ibn Zamil | https://en.wikipedia.org/wiki/Muqrin_ibn_Zamil | CC BY-SA | Wikipedia | | | | sources/gap-21-muqrin-ibn-zamil-defence-bahrain.md |
