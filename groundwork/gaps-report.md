@@ -59,3 +59,8 @@
 | 37 | Seasonal fishing communities in prehistoric Bahrain | Dilmun | https://en.wikipedia.org/wiki/Dilmun | CC BY-SA | Wikipedia | | | | sources/gap-37-seasonal-fishing-communities-prehistoric-bahrain.md |
 | 38 | Merchants and craftspeople at Qal'at al-Bahrain | Qal'at al-Bahrain | https://en.wikipedia.org/wiki/Qal%27at_al-Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-38-merchants-craftspeople-qal-at-al-bahrain.md |
 | 39 | Inhabitants of early Islamic Bilad al-Qadim | Not found | Not found | Not found | | | | |
+
+## Gap-fill subjects 40-42
+| 40 | Bahrani village communities in the northern date gardens | Bahrain | https://en.wikipedia.org/wiki/Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-40-bahrain.md |
+| 41 | Utub family networks in Muharraq and Zubara | Bani_Utbah | https://en.wikipedia.org/wiki/Bani_Utbah | CC BY-SA | Wikipedia | | | | sources/gap-41-bani-utbah.md |
+| 42 | Huwala migration across the Gulf and family memory in Bahrain | Huwala_people | https://en.wikipedia.org/wiki/Huwala_people | CC BY-SA | Wikipedia | | | | sources/gap-42-huwala-people.md |
