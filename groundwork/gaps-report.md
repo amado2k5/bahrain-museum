@@ -135,3 +135,6 @@
 | 82 | Urdu and Malayalam in Bahrain's migrant newspapers | Mass media in Bahrain | https://en.wikipedia.org/wiki/Mass_media_in_Bahrain | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-82-mass-media-in-bahrain.md |
 | 83 | Sign language and Deaf education in Bahrain | Not found | Not found | Not found | | | | |
 | 84 | Place names and oral geography of Bahrain's springs | Geography of Bahrain | https://en.wikipedia.org/wiki/Geography_of_Bahrain | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-84-geography-of-bahrain.md |
+| 85 | Pottery decoration in the Kassite period at Qal’at al-Bahrain | Kassites | https://en.wikipedia.org/wiki/Kassites | CC BY-SA | Wikipedia | | | | /Volumes/LaCie/devin-harvest/bahrain/sources/gap-85-kassites-kassite-pottery-qalat-al-bahrain.md |
+| 86 | Stone carving on Tylos commemorative monuments | Bahrain National Museum | https://en.wikipedia.org/wiki/Bahrain_National_Museum | CC BY-SA | Wikipedia | | | | /Volumes/LaCie/devin-harvest/bahrain/sources/gap-86-bahrain-national-museum-tylos-stone-carving.md |
+| 87 | Palm leaf basket weaving in Karbabad | Not found | Not found (hosts checked: en.wikipedia.org, ar.wikipedia.org, archive.org) | Not found | | | | |
