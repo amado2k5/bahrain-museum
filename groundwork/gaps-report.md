@@ -191,3 +191,9 @@
 | 118 | Late antique Christian occupation at Samahij on Muharraq | Beth_Qatraye | https://en.wikipedia.org/wiki/Beth_Qatraye | CC BY-SA | Wikipedia | | | | sources/gap-118-beth-qatraye.md |
 | 119 | The location of early Islamic settlements around Awal | Eastern_Arabia | https://en.wikipedia.org/wiki/Eastern_Arabia | CC BY-SA | Wikipedia | | | | sources/gap-119-eastern-arabia.md |
 | 120 | Bilad al-Qadim as a centre of learning and administration | ÃÂ¨ÃÂÃÂ§ÃÂ¯ | https://ar.wikipedia.org/wiki/ÃÂ¨ÃÂÃÂ§ÃÂ¯_ÃÂ§ÃÂ | CC BY-SA | Wikipedia | | | | sources/gap-120-bilad-al-qadim-ar.md |
+
+
+## Gap-fill subjects 121-123
+| 121 | Medieval settlement remains at Aali and their relationship to the mounds | A'ali | https://en.wikipedia.org/wiki/A%27ali | CC BY-SA | en.wikipedia.org | | | | sources/gap-121-aali-settlement-mounds.md |
+| 122 | Safavid administration and the fort after Portuguese withdrawal | Qal'at al-Bahreïn | https://fr.wikipedia.org/wiki/Qal%27at_al-Bahre%C3%AFn | CC BY-SA | fr.wikipedia.org | | | | sources/gap-122-safavid-administration-fort-after-portuguese-withdrawal.md |
+| 123 | Seasonal fishing settlements on the Hawar Islands | Hawar Islands | https://en.wikipedia.org/wiki/Hawar_Islands | CC BY-SA | en.wikipedia.org | | | | sources/gap-123-hawar-islands.md |
