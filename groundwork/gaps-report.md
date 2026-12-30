@@ -143,3 +143,8 @@
 | 88 | Kuraar embroidery in Muharraq | Kurar (embroidery) | https://en.wikipedia.org/wiki/Kurar_(embroidery) | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-88-kurar-embroidery-muharraq.md |
 | 89 | Contemporary printmaking and art education in Bahrain | Bahraini art | https://en.wikipedia.org/wiki/Bahraini_art | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-89-bahraini-art-contemporary-printmaking.md |
 | 90 | Irrigation turns in the date gardens of Budaiya | Budaiya | https://en.wikipedia.org/wiki/Budaiya | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-90-budaiya-date-gardens-irrigation.md |
+
+## Gap-fill subjects 91-93
+| 91 | Food and sleeping arrangements aboard pearl boats | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
+| 92 | 1970 Bahraini independence survey | 1970 Bahraini independence survey | https://en.wikipedia.org/wiki/1970_Bahraini_independence_survey | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-92-bahraini-independence-survey.md |
+| 93 | Qatar v. Bahrain | Qatar v. Bahrain | https://en.wikipedia.org/wiki/Qatar_v._Bahrain | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-93-qatar-v-bahrain.md |
