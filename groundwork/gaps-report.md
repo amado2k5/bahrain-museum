@@ -104,3 +104,8 @@
 | 64 | Ramadan hospitality in the neighbourhoods of Manama | https://en.wikipedia.org/wiki/Ramadan | CC BY-SA (Wikipedia text) | Wikipedia | | | | | sources/gap-64-ramadan-hospitality-manama-neighbourhoods.md |
 | 65 | Eid prayer grounds and family visiting in Muharraq | https://en.wikipedia.org/wiki/Eid%20al-Fitr | CC BY-SA (Wikipedia text) | Wikipedia | | | | | sources/gap-65-eid-prayer-grounds-muharraq.md |
 | 66 | Bahraini Hajj journeys by sea to Jeddah | https://en.wikipedia.org/wiki/Hajj | CC BY-SA (Wikipedia text) | Wikipedia | | | | | sources/gap-66-bahraini-hajj-journeys-sea-jeddah.md |
+
+## Gap-fill subjects 67-69
+| 67 | Provisioning Bahraini Hajj caravans for the overland journey | History of the Hajj | https://en.wikipedia.org/wiki/History_of_the_Hajj | CC BY-SA | Wikipedia | | | | sources/gap-67-history-of-the-hajj.md |
+| 68 | Pilgrimage logistics across the King Fahd Causeway | King Fahd Causeway | https://en.wikipedia.org/wiki/King_Fahd_Causeway | CC BY-SA | Wikipedia | | | | sources/gap-68-king-fahd-causeway.md |
+| 69 | Bahraini pilgrims' memoirs before scheduled air travel | Not found | Not found (hosts checked: en.wikipedia.org API, archive.org) | Not found | | | | | |
