@@ -43,3 +43,8 @@
 | 28 | Not found (searches exhausted) | | | | | | | | |
 | 29 | Haya Al Khalifa and international diplomacy | Haya Rashed Al-Khalifa | https://en.wikipedia.org/wiki/Haya_Rashed_Al-Khalifa | CC BY-SA | Wikipedia | | | | sources/gap-29-haya-al-khalifa-international-diplomacy.md |
 | 30 | Hamad bin Isa Al Khalifa and constitutional change | Hamad bin Isa Al Khalifa | https://en.wikipedia.org/wiki/Hamad_bin_Isa_Al_Khalifa | CC BY-SA | Wikipedia | | | | sources/gap-30-hamad-bin-isa-constitutional-change.md |
+
+## Gap-fill subjects 31-33
+| 31 | State Security Law and judicial safeguards | State Security Law in Bahrain | https://en.wikipedia.org/wiki/State_Security_Law_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-31-state-security-law.md |
+| 32 | Not found (searches exhausted) | | | | | | | | |
+| 33 | Oil company dismissals and the uprising of March 1965 | March Intifada | https://en.wikipedia.org/wiki/March_Intifada | CC BY-SA | Wikipedia | | | | sources/gap-33-march-intifada.md |
