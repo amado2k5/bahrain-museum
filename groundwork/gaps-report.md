@@ -212,3 +212,8 @@
 | 130 | The old lanes and family houses of Busaiteen | Busaiteen | https://en.wikipedia.org/wiki/Busaiteen | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-130-busaiteen-old-lanes-family-houses.md |
 | 131 | The Indian trading community and the Hindu temple in Manama | Indians in Bahrain | https://en.wikipedia.org/wiki/Indians_in_Bahrain | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-131-indian-trading-community-hindu-temple-manama.md |
 | 132 | The synagogue and Jewish commercial life in Manama | History of the Jews in Bahrain | https://en.wikipedia.org/wiki/History_of_the_Jews_in_Bahrain | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-132-synagogue-jewish-commercial-life-manama.md |
+
+## Gap-fill subjects 133-135
+| 133 | Riffa Fort and the growth of the eastern settlement | Riffa_Fort | https://en.wikipedia.org/wiki/Riffa_Fort | CC BY-SA (Wikipedia text) | | | | sources/gap-133-riffa-fort-eastern-settlement.md |
+| 134 | The Jasra House and domestic architecture on the west coast | Jasra | https://en.wikipedia.org/wiki/Jasra | CC BY-SA (Wikipedia text) | | | | sources/gap-134-jasra-house-domestic-architecture-west-coast.md |
+| 135 | The first oil well and drilling landscape near Jabal al-Dukhan | First_Oil_Well,_Bahrain | https://en.wikipedia.org/wiki/First_Oil_Well,_Bahrain | CC BY-SA (Wikipedia text) | | | | sources/gap-135-first-oil-well-jabal-al-dukhan.md |
