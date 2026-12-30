@@ -20,3 +20,6 @@
 | 10 | Assyrian accounts of tribute from Dilmun | https://en.wikipedia.org/wiki/Dilmun | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-10-dilmun-assyrian-tribute.md |
 | 11 | Achaemenid links with the islands | https://en.wikipedia.org/wiki/Achaemenid_Empire | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-11-achaemenid-empire-bahrain.md |
 | 12 | Characene and Parthian connections with Tylos | https://en.wikipedia.org/wiki/Tylos | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-12-tylos-charcene-parthian.md |
+| 13 | Sasanian administration and Christian communities | Bahrain | https://en.wikipedia.org/wiki/Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-13-sasanian-administration-christian-communities.md |
+| 14 | Safavid governors and local intermediaries | Safavid Bahrain | https://en.wikipedia.org/wiki/Safavid_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-14-safavid-governors-local-intermediaries.md |
+| 15 | Omani expeditions and authority on the islands | Bahrain | https://en.wikipedia.org/wiki/Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-15-omani-expeditions-authority-islands.md |
