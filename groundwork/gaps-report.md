@@ -39,3 +39,7 @@
 | 25 | Abdullah bin Ahmad and succession disputes | Abdullah bin Ahmad Al Khalifa | https://en.wikipedia.org/wiki/Abdullah_bin_Ahmad_Al_Khalifa | CC BY-SA | Wikipedia | | | | sources/gap-25-abdullah-bin-ahmad-succession-disputes.md |
 | 26 | Abdulrahman Al Bakir and nationalist politics | National Union Committee | https://en.wikipedia.org/wiki/National_Union_Committee | CC BY-SA | Wikipedia | | | | sources/gap-26-abdulrahman-al-bakir-nationalist-politics.md |
 | 27 | Abdulaziz Al Shamlan and constitutional demands | National Union Committee | https://en.wikipedia.org/wiki/National_Union_Committee | CC BY-SA | Wikipedia | | | | sources/gap-27-abdulaziz-al-shamlan-constitutional-demands.md |
+## Gap-fill subjects 28-30
+| 28 | Not found (searches exhausted) | | | | | | | | |
+| 29 | Haya Al Khalifa and international diplomacy | Haya Rashed Al-Khalifa | https://en.wikipedia.org/wiki/Haya_Rashed_Al-Khalifa | CC BY-SA | Wikipedia | | | | sources/gap-29-haya-al-khalifa-international-diplomacy.md |
+| 30 | Hamad bin Isa Al Khalifa and constitutional change | Hamad bin Isa Al Khalifa | https://en.wikipedia.org/wiki/Hamad_bin_Isa_Al_Khalifa | CC BY-SA | Wikipedia | | | | sources/gap-30-hamad-bin-isa-constitutional-change.md |
