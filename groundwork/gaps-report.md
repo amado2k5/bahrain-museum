@@ -158,3 +158,8 @@
 | 97 | Commuting from Hamad Town to Manama | Hamad Town | https://en.wikipedia.org/wiki/Hamad_Town | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | /Volumes/LaCie/devin-harvest/bahrain/sources/gap-97-commuting-hamad-town-manama.md |
 | 98 | Shared accommodation and daily routines of migrant workers in Bahrain | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
 | 99 | Evidence for women’s work in Dilmun textile production | دلمون | https://ar.wikipedia.org/wiki/دلمون | CC BY-SA (Wikipedia text) | ar.wikipedia.org | | | | /Volumes/LaCie/devin-harvest/bahrain/sources/gap-99-womens-work-dilmun-textile-production.md |
+
+## Gap-fill subjects 100-102
+| 100 | Women’s dress and ornament in Tylos sculpture | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
+| 101 | Women managing household debts during the pearl diving season | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
+| 102 | Women traders at Bahrain’s village markets | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
