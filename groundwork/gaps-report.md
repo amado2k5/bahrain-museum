@@ -130,3 +130,8 @@
 | 79 | Bahrani Arabic in Sitra and the northern villages | Baharna | https://en.wikipedia.org/wiki/Baharna | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-79-baharna-bahrani-arabic-sitra.md |
 | 80 | Sunni urban Arabic in Muharraq and Manama | Bahraini Gulf Arabic | https://en.wikipedia.org/wiki/Bahraini_Gulf_Arabic | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-80-bahraini-gulf-arabic.md |
 | 81 | Ajam family language transmission in Bahrain | Achomi language | https://en.wikipedia.org/wiki/Achomi_language | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-81-achomi-language-bahrain-ajam.md |
+
+## Gap-fill subjects 82-84
+| 82 | Urdu and Malayalam in Bahrain's migrant newspapers | Mass media in Bahrain | https://en.wikipedia.org/wiki/Mass_media_in_Bahrain | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-82-mass-media-in-bahrain.md |
+| 83 | Sign language and Deaf education in Bahrain | Not found | Not found | Not found | | | | |
+| 84 | Place names and oral geography of Bahrain's springs | Geography of Bahrain | https://en.wikipedia.org/wiki/Geography_of_Bahrain | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-84-geography-of-bahrain.md |
