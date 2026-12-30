@@ -222,3 +222,8 @@
 | 136 | Housing and recreation in Awali oil town | Awali | https://es.wikipedia.org/wiki/Awali | CC BY-SA (Wikipedia text) | es.wikipedia.org | | | sources/gap-136-awali-oil-town-housing-recreation.md |
 | 137 | Fishing villages and industrial expansion at Ma'ameer | Ma'ameer | https://en.wikipedia.org/wiki/Ma%27ameer | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | sources/gap-137-ma-ameer-fishing-villages-industrial-expansion.md |
 | 138 | Planned neighbourhoods and public services in Isa Town | ÃÂ¹ÃÂÃÂ³ÃÂ | https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%B9%D9%8A%D8%B3%D9%89 | CC BY-SA (Wikipedia text) | ar.wikipedia.org | | | sources/gap-138-isa-town-ar.md |
+
+## Gap-fill subjects 139-141
+| 139 | Hamad Town and the preservation of archaeological sites | مدينة حمد | https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%AD%D9%85%D8%AF | CC BY-SA | ar.wikipedia.org | | | sources/gap-139-hamad-town-archaeology.md |
+| 140 | The dry dock and ship repair industry at Hidd | Arab Shipbuilding and Repair Yard Company | https://en.wikipedia.org/wiki/Arab_Shipbuilding_and_Repair_Yard_Company | CC BY-SA | en.wikipedia.org | | | sources/gap-140-asry-dry-dock-hidd.md |
+| 141 | The transformation of the Pearl Roundabout site | Pearl Roundabout | https://en.wikipedia.org/wiki/Pearl_Roundabout | CC BY-SA | en.wikipedia.org | | | sources/gap-141-pearl-roundabout-site.md |
