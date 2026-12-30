@@ -74,3 +74,8 @@
 | 46 | Najdi trading families in Bahrain’s pearl economy | Dawasir | https://en.wikipedia.org/wiki/Dawasir | CC BY-SA | Wikipedia | | | | sources/gap-46-najdi-trading-families-pearl-economy.md |
 | 47 | Sitra households and migration into industrial employment | Sitra | https://en.wikipedia.org/wiki/Sitra | CC BY-SA | Wikipedia | | | | sources/gap-47-sitra-households-industrial-employment.md |
 | 48 | Bangladeshi workers and community networks in Manama | Migrant workers in Bahrain | https://en.wikipedia.org/wiki/Migrant_workers_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-48-bangladeshi-workers-community-networks-manama.md |
+
+## Gap-fill subjects 49-51
+| 49 | Filipino associations and mutual aid in contemporary Bahrain | Filipinos in Bahrain | https://en.wikipedia.org/wiki/Filipinos_in_Bahrain | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-49-filipino-associations-bahrain.md |
+| 50 | Sunni congregations and neighbourhood life in Muharraq | Muharraq | https://en.wikipedia.org/wiki/Muharraq | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-50-muharraq-sunni-congregations-neighbourhood.md |
+| 51 | Shia congregations and village institutions in Diraz | Diraz | https://en.wikipedia.org/wiki/Diraz | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-51-diraz-shia-congregations-village-institutions.md |
