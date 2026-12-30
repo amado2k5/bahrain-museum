@@ -109,3 +109,8 @@
 | 67 | Provisioning Bahraini Hajj caravans for the overland journey | History of the Hajj | https://en.wikipedia.org/wiki/History_of_the_Hajj | CC BY-SA | Wikipedia | | | | sources/gap-67-history-of-the-hajj.md |
 | 68 | Pilgrimage logistics across the King Fahd Causeway | King Fahd Causeway | https://en.wikipedia.org/wiki/King_Fahd_Causeway | CC BY-SA | Wikipedia | | | | sources/gap-68-king-fahd-causeway.md |
 | 69 | Bahraini pilgrims' memoirs before scheduled air travel | Not found | Not found (hosts checked: en.wikipedia.org API, archive.org) | Not found | | | | | |
+
+## Gap-fill subjects 70-72
+| 70 | Shia scholarly networks linking Bahrain and Najaf | Najaf | https://en.wikipedia.org/wiki/Najaf | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-70-najaf.md |
+| 71 | Jaafari endowments and village land records in Bahrain | Ja'fari school | https://en.wikipedia.org/wiki/Ja'fari_school | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-71-ja-fari-school.md |
+| 72 | Shia mourning processions and assembly halls in Manama | Ashura | https://en.wikipedia.org/wiki/Ashura | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-72-ashura.md |
