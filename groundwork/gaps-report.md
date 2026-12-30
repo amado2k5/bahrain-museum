@@ -186,3 +186,8 @@
 | 115 | Iron Age occupation at the fort and surrounding villages | https://ar.wikipedia.org/wiki/ÙÙØ¹Ø©_Ø§ÙØ¨Ø­Ø±ÙÙ | CC BY-SA | Wikipedia | | | | sources/gap-115-qalat-al-bahrain-ar.md |
 | 116 | Tylos burial goods at Al Hajar | https://ar.wikipedia.org/wiki/Ø§ÙØ­Ø¬Ø±_(Ø¨Ø­Ø±ÙÙ) | CC BY-SA | Wikipedia | | | | sources/gap-116-al-hajar-ar.md |
 | 117 | Graves and settlement evidence at Abu Saiba | Not found | Not found (hosts checked: en.wikipedia.org, ar.wikipedia.org) | Not found | | | | |
+
+## Gap-fill subjects 118-120
+| 118 | Late antique Christian occupation at Samahij on Muharraq | Beth_Qatraye | https://en.wikipedia.org/wiki/Beth_Qatraye | CC BY-SA | Wikipedia | | | | sources/gap-118-beth-qatraye.md |
+| 119 | The location of early Islamic settlements around Awal | Eastern_Arabia | https://en.wikipedia.org/wiki/Eastern_Arabia | CC BY-SA | Wikipedia | | | | sources/gap-119-eastern-arabia.md |
+| 120 | Bilad al-Qadim as a centre of learning and administration | ÃÂ¨ÃÂÃÂ§ÃÂ¯ | https://ar.wikipedia.org/wiki/ÃÂ¨ÃÂÃÂ§ÃÂ¯_ÃÂ§ÃÂ | CC BY-SA | Wikipedia | | | | sources/gap-120-bilad-al-qadim-ar.md |
