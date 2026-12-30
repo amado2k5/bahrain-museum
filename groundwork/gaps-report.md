@@ -29,3 +29,8 @@
 | 19 | Abu Said al-Jannabi and eastern Arabian power | Abu Sa'id al-Jannabi | https://en.wikipedia.org/wiki/Abu_Sa'id_al-Jannabi | CC BY-SA | Wikipedia | | | | sources/gap-19-abu-said-al-jannabi-eastern-arabian-power.md |
 | 20 | Abdullah ibn Ali al-Uyuni and the end of Qarmatian rule | Uyunid dynasty | https://en.wikipedia.org/wiki/Uyunid_dynasty | CC BY-SA | Wikipedia | | | | sources/gap-20-abdullah-ibn-ali-al-uyuni-end-qarmatian-rule.md |
 | 21 | Muqrin ibn Zamil and the defence of Bahrain | Muqrin ibn Zamil | https://en.wikipedia.org/wiki/Muqrin_ibn_Zamil | CC BY-SA | Wikipedia | | | | sources/gap-21-muqrin-ibn-zamil-defence-bahrain.md |
+
+## Gap-fill subjects 22-24
+| 22 | Yusuf al-Bahrani and networks of religious scholarship | Yusuf al-Bahrani | https://en.wikipedia.org/wiki/Yusuf_al-Bahrani | CC BY-SA | Wikipedia | | | | sources/gap-22-yusuf-al-bahrani-religious-scholarship.md |
+| 23 | Ahmad al-Fatih and accounts of the transfer of power | Bahrain and its Dependencies | https://en.wikipedia.org/wiki/Bahrain_and_its_Dependencies | CC BY-SA | Wikipedia | | | | sources/gap-23-ahmad-al-fatih-transfer-of-power.md |
+| 24 | Salman bin Ahmad and governance from Riffa | Bahrain and its Dependencies | https://en.wikipedia.org/wiki/Bahrain_and_its_Dependencies | CC BY-SA | Wikipedia | | | | sources/gap-24-salman-bin-ahmad-riffa-governance.md |
