@@ -119,3 +119,9 @@
 | 73 | Bahraini Shia pilgrimage travel to Karbala | Karbala | https://en.wikipedia.org/wiki/Karbala | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-73-bahraini-shia-pilgrimage-travel-to-karbala.md |
 | 74 | Greek inscriptions from the Tylos period in Bahrain | تيلوس | https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D9%84%D9%88%D8%B3 | CC BY-SA (Wikipedia text) | ar.wikipedia.org | | | | sources/gap-74-greek-inscriptions-from-the-tylos-period-in-bahrain.md |
 | 75 | Evidence for Syriac writing in early Christian Bahrain | Syriac Christianity | https://en.wikipedia.org/wiki/Syriac_Christianity | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-75-evidence-for-syriac-writing-in-early-christian-bahrain.md |
+
+## Gap-fill subjects 76-78
+
+| 76 | Arabic inscriptions at the Al Khamis Mosque | مسجد الخميص | https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B5 | CC BY-SA (Wikipedia text) | ar.wikipedia.org | | | | sources/gap-76-khamis-mosque-arabic-inscriptions.md |
+| 77 | Persian correspondence of Manama merchants | Not found | Not found | Not found | | | | |
+| 78 | Gujarati account books in Bahrain's pearl trade | Not found | Not found | Not found | | | | |
