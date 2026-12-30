@@ -217,3 +217,8 @@
 | 133 | Riffa Fort and the growth of the eastern settlement | Riffa_Fort | https://en.wikipedia.org/wiki/Riffa_Fort | CC BY-SA (Wikipedia text) | | | | sources/gap-133-riffa-fort-eastern-settlement.md |
 | 134 | The Jasra House and domestic architecture on the west coast | Jasra | https://en.wikipedia.org/wiki/Jasra | CC BY-SA (Wikipedia text) | | | | sources/gap-134-jasra-house-domestic-architecture-west-coast.md |
 | 135 | The first oil well and drilling landscape near Jabal al-Dukhan | First_Oil_Well,_Bahrain | https://en.wikipedia.org/wiki/First_Oil_Well,_Bahrain | CC BY-SA (Wikipedia text) | | | | sources/gap-135-first-oil-well-jabal-al-dukhan.md |
+
+## Gap-fill subjects 136-138
+| 136 | Housing and recreation in Awali oil town | Awali | https://es.wikipedia.org/wiki/Awali | CC BY-SA (Wikipedia text) | es.wikipedia.org | | | sources/gap-136-awali-oil-town-housing-recreation.md |
+| 137 | Fishing villages and industrial expansion at Ma'ameer | Ma'ameer | https://en.wikipedia.org/wiki/Ma%27ameer | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | sources/gap-137-ma-ameer-fishing-villages-industrial-expansion.md |
+| 138 | Planned neighbourhoods and public services in Isa Town | ÃÂ¹ÃÂÃÂ³ÃÂ | https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%B9%D9%8A%D8%B3%D9%89 | CC BY-SA (Wikipedia text) | ar.wikipedia.org | | | sources/gap-138-isa-town-ar.md |
