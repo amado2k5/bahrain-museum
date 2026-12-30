@@ -207,3 +207,8 @@
 | 127 | Basket weaving and date palms at Karbabad | Basket weaving | https://en.wikipedia.org/wiki/Basket_weaving | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-127-basket-weaving-date-palms-karbabad.md |
 | 128 | Boatbuilding yards on the shore of Muharraq | Dhow | https://en.wikipedia.org/wiki/Dhow | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-128-boatbuilding-yards-muharraq-shore.md |
 | 129 | The fort and waterfront settlement at Arad | Arad Fort | https://en.wikipedia.org/wiki/Arad_Fort | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-129-arad-fort-waterfront-settlement.md |
+
+## Gap-fill subjects 130-132
+| 130 | The old lanes and family houses of Busaiteen | Busaiteen | https://en.wikipedia.org/wiki/Busaiteen | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-130-busaiteen-old-lanes-family-houses.md |
+| 131 | The Indian trading community and the Hindu temple in Manama | Indians in Bahrain | https://en.wikipedia.org/wiki/Indians_in_Bahrain | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-131-indian-trading-community-hindu-temple-manama.md |
+| 132 | The synagogue and Jewish commercial life in Manama | History of the Jews in Bahrain | https://en.wikipedia.org/wiki/History_of_the_Jews_in_Bahrain | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-132-synagogue-jewish-commercial-life-manama.md |
