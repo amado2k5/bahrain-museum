@@ -148,3 +148,8 @@
 | 91 | Food and sleeping arrangements aboard pearl boats | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
 | 92 | 1970 Bahraini independence survey | 1970 Bahraini independence survey | https://en.wikipedia.org/wiki/1970_Bahraini_independence_survey | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-92-bahraini-independence-survey.md |
 | 93 | Qatar v. Bahrain | Qatar v. Bahrain | https://en.wikipedia.org/wiki/Qatar_v._Bahrain | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-93-qatar-v-bahrain.md |
+
+## Gap-fill subjects 94-96
+| 94 | Housing and recreation in the Awali oil camp | https://en.wikipedia.org/wiki/Awali | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-94-awali-oil-camp.md |
+| 95 | School journeys from the islands before modern bridges | Not found | Not found (hosts checked: en.wikipedia.org API, ar.wikipedia.org API) | Not found | | | | | |
+| 96 | Family moves to public housing in Isa Town | https://en.wikipedia.org/wiki/Isa_Town | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-96-isa-town-public-housing.md |
