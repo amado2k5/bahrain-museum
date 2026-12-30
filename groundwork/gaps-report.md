@@ -94,3 +94,8 @@
 | 58 | Baha'i community life in Bahrain | BahÃÂ¡'ÃÂ­ Faith in Bahrain | https://en.wikipedia.org/wiki/Bah%C3%A1%27%C3%AD_Faith_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-58-bahai-faith-bahrain.md |
 | 59 | Buddhist worship among migrant communities in Bahrain | Not found | Not found | Not found | | | | | |
 | 60 | Sunni accounts of the arrival of Islam in Bahrain | Islam in Bahrain | https://en.wikipedia.org/wiki/Islam_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-60-islam-in-bahrain.md |
+
+## Gap-fill subjects 61-63
+| 61 | Sunni endowment records and mosque maintenance in Riffa | https://en.wikipedia.org/wiki/Waqf | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-61-sunni-endowment-records-riffa.md |
+| 62 | Mosque architecture and inscriptions at Al Khamis | https://en.wikipedia.org/wiki/Khamis_Mosque | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-62-khamis-mosque-architecture-inscriptions.md |
+| 63 | Qibla orientation and rebuilding phases in Bahrain's historic mosques | https://en.wikipedia.org/wiki/Qibla | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-63-qibla-orientation-rebuilding-phases.md |
