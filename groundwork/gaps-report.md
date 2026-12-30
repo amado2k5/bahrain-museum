@@ -163,3 +163,8 @@
 | 100 | Women’s dress and ornament in Tylos sculpture | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
 | 101 | Women managing household debts during the pearl diving season | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
 | 102 | Women traders at Bahrain’s village markets | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
+
+## Gap-fill subjects 103-105
+| 103 | Women’s collective work in Muharraq embroidery circles | Kurar | https://pl.wikipedia.org/wiki/Kurar | CC BY-SA | pl.wikipedia.org | | | | sources/gap-103-kurar-embroidery-muharraq.md |
+| 104 | Women as founders of charitable endowments in Bahrain | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
+| 105 | Women teaching in neighbourhood kuttab schools | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
