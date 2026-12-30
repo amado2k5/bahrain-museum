@@ -89,3 +89,8 @@
 | 55 | Sikh congregations and community kitchens in Bahrain | Religion in Bahrain | https://en.wikipedia.org/wiki/Religion_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-55-sikh-congregations-community-kitchens-bahrain.md |
 | 56 | Protestant mission schools and medical work in Manama | American Mission Hospital | https://en.wikipedia.org/wiki/American_Mission_Hospital | CC BY-SA | Wikipedia | | | | sources/gap-56-protestant-mission-schools-medical-work-manama.md |
 | 57 | Orthodox Christian migrant congregations in Bahrain | Christianity in Bahrain | https://en.wikipedia.org/wiki/Christianity_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-57-orthodox-christian-migrant-congregations-bahrain.md |
+
+## Gap-fill subjects 58-60
+| 58 | Baha'i community life in Bahrain | BahÃÂ¡'ÃÂ­ Faith in Bahrain | https://en.wikipedia.org/wiki/Bah%C3%A1%27%C3%AD_Faith_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-58-bahai-faith-bahrain.md |
+| 59 | Buddhist worship among migrant communities in Bahrain | Not found | Not found | Not found | | | | | |
+| 60 | Sunni accounts of the arrival of Islam in Bahrain | Islam in Bahrain | https://en.wikipedia.org/wiki/Islam_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-60-islam-in-bahrain.md |
