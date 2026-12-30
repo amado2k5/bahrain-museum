@@ -54,3 +54,8 @@
 | 34 | Dissolution of the first National Assembly and emergency powers | National Assembly (Bahrain) | https://en.wikipedia.org/wiki/National%20Assembly%20%28Bahrain%29 | CC BY-SA | Wikipedia | | | | sources/gap-34-dissolution-first-national-assembly.md |
 | 35 | Demolition of religious sites and disputes over reconstruction | Human rights in Bahrain | https://en.wikipedia.org/wiki/Human%20rights%20in%20Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-35-demolition-religious-sites.md |
 | 36 | Dismissals and reinstatement of workers after the protests | 2011 Bahraini uprising | https://en.wikipedia.org/wiki/2011%20Bahraini%20uprising | CC BY-SA | Wikipedia | | | | sources/gap-36-dismissals-reinstatement-workers.md |
+
+## Gap-fill subjects 37-39
+| 37 | Seasonal fishing communities in prehistoric Bahrain | Dilmun | https://en.wikipedia.org/wiki/Dilmun | CC BY-SA | Wikipedia | | | | sources/gap-37-seasonal-fishing-communities-prehistoric-bahrain.md |
+| 38 | Merchants and craftspeople at Qal'at al-Bahrain | Qal'at al-Bahrain | https://en.wikipedia.org/wiki/Qal%27at_al-Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-38-merchants-craftspeople-qal-at-al-bahrain.md |
+| 39 | Inhabitants of early Islamic Bilad al-Qadim | Not found | Not found | Not found | | | | |
