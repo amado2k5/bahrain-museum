@@ -69,3 +69,8 @@
 | 43 | Ajam neighbourhoods and trading families in Manama | Ajam of Bahrain | https://en.wikipedia.org/wiki/Ajam_of_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-43-ajam-neighbourhoods-trading-families-manama.md |
 | 44 | People of African descent in Bahrainâs diving ports | Afro-Arabes | https://fr.wikipedia.org/wiki/Afro-Arabes | CC BY-SA | Wikipedia | | | | sources/gap-44-people-african-descent-bahrain-diving-ports.md |
 | 45 | Baloch settlement and employment in Bahrain | Baloutche | https://fr.wikipedia.org/wiki/Baloutche | CC BY-SA | Wikipedia | | | | sources/gap-45-baloch-settlement-employment-bahrain.md |
+
+## Gap-fill subjects 46-48
+| 46 | Najdi trading families in Bahrain’s pearl economy | Dawasir | https://en.wikipedia.org/wiki/Dawasir | CC BY-SA | Wikipedia | | | | sources/gap-46-najdi-trading-families-pearl-economy.md |
+| 47 | Sitra households and migration into industrial employment | Sitra | https://en.wikipedia.org/wiki/Sitra | CC BY-SA | Wikipedia | | | | sources/gap-47-sitra-households-industrial-employment.md |
+| 48 | Bangladeshi workers and community networks in Manama | Migrant workers in Bahrain | https://en.wikipedia.org/wiki/Migrant_workers_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-48-bangladeshi-workers-community-networks-manama.md |
