@@ -173,3 +173,8 @@
 | 106 | Girls' early formal education in Muharraq | Education in Bahrain | https://en.wikipedia.org/wiki/Education_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-106-girls-education-muharraq.md |
 | 107 | Midwives and changing childbirth practices in Bahrain | Naeema al-Gasseer | https://en.wikipedia.org/wiki/Naeema_al-Gasseer | CC BY-SA | Wikipedia | | | | sources/gap-107-midwives-childbirth-bahrain.md |
 | 108 | Bahraini nurses and training at the mission hospital | Healthcare in Bahrain | https://en.wikipedia.org/wiki/Healthcare_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-108-nurses-mission-hospital.md |
+
+## Gap-fill subjects 109-111
+| 109 | Women's associations and adult literacy in Manama | Women_in_Bahrain | https://en.wikipedia.org/wiki/Women_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-109-womens-associations-literacy-manama.md |
+| 110 | Stone tool scatters and the dating of early occupation in Bahrain | Al_Markh | https://en.wikipedia.org/wiki/Al_Markh | CC BY-SA | Wikipedia | | | | sources/gap-110-al-markh-stone-tools.md |
+| 111 | The stone platform and temple at Diraz | Diraz_Temple | https://en.wikipedia.org/wiki/Diraz_Temple | CC BY-SA | Wikipedia | | | | sources/gap-111-diraz-temple.md |
