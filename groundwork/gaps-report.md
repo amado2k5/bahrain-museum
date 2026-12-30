@@ -79,3 +79,8 @@
 | 49 | Filipino associations and mutual aid in contemporary Bahrain | Filipinos in Bahrain | https://en.wikipedia.org/wiki/Filipinos_in_Bahrain | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-49-filipino-associations-bahrain.md |
 | 50 | Sunni congregations and neighbourhood life in Muharraq | Muharraq | https://en.wikipedia.org/wiki/Muharraq | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-50-muharraq-sunni-congregations-neighbourhood.md |
 | 51 | Shia congregations and village institutions in Diraz | Diraz | https://en.wikipedia.org/wiki/Diraz | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-51-diraz-shia-congregations-village-institutions.md |
+
+## Gap-fill subjects 52-54
+| 52 | Tylos beliefs in commemorative sculpture | Pre-Islamic Arabia | https://en.wikipedia.org/wiki/Pre-Islamic_Arabia | CC BY-SA | Wikipedia | | | | sources/gap-52-pre-islamic-arabia.md |
+| 53 | Early Christian communities at Samahij | Christianity in pre-Islamic Arabia | https://en.wikipedia.org/wiki/Christianity_in_pre-Islamic_Arabia | CC BY-SA | Wikipedia | | | | sources/gap-53-christianity-in-pre-islamic-arabia.md |
+| 54 | Hindu merchants and the temple in Manama souq | Shrinathji Temple, Bahrain | https://en.wikipedia.org/wiki/Shrinathji_Temple,_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-54-shrinathji-temple-bahrain.md |
