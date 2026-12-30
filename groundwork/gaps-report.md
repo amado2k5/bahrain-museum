@@ -197,3 +197,8 @@
 | 121 | Medieval settlement remains at Aali and their relationship to the mounds | A'ali | https://en.wikipedia.org/wiki/A%27ali | CC BY-SA | en.wikipedia.org | | | | sources/gap-121-aali-settlement-mounds.md |
 | 122 | Safavid administration and the fort after Portuguese withdrawal | Qal'at al-Bahreïn | https://fr.wikipedia.org/wiki/Qal%27at_al-Bahre%C3%AFn | CC BY-SA | fr.wikipedia.org | | | | sources/gap-122-safavid-administration-fort-after-portuguese-withdrawal.md |
 | 123 | Seasonal fishing settlements on the Hawar Islands | Hawar Islands | https://en.wikipedia.org/wiki/Hawar_Islands | CC BY-SA | en.wikipedia.org | | | | sources/gap-123-hawar-islands.md |
+
+## Gap-fill subjects 124-126
+| 124 | The historic village and date gardens at Jidhafs | Jidhafs | https://en.wikipedia.org/wiki/Jidhafs | CC BY-SA | en.wikipedia.org | | | | sources/gap-124-jidhafs-historic-village-date-gardens.md |
+| 125 | Water channels and settlement at Karbabad | Karbabad | https://en.wikipedia.org/wiki/Karbabad | CC BY-SA | en.wikipedia.org | | | | sources/gap-125-karbabad-water-channels-settlement.md |
+| 126 | The pottery workshops of Aali village | A'ali (Bahrain) | https://ar.wikipedia.org/wiki/%D8%B9%D8%A7%D9%84%D9%8A_(%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86) | CC BY-SA | ar.wikipedia.org | | | | sources/gap-126-aali-pottery-workshops-ar.md |
