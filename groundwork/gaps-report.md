@@ -84,3 +84,8 @@
 | 52 | Tylos beliefs in commemorative sculpture | Pre-Islamic Arabia | https://en.wikipedia.org/wiki/Pre-Islamic_Arabia | CC BY-SA | Wikipedia | | | | sources/gap-52-pre-islamic-arabia.md |
 | 53 | Early Christian communities at Samahij | Christianity in pre-Islamic Arabia | https://en.wikipedia.org/wiki/Christianity_in_pre-Islamic_Arabia | CC BY-SA | Wikipedia | | | | sources/gap-53-christianity-in-pre-islamic-arabia.md |
 | 54 | Hindu merchants and the temple in Manama souq | Shrinathji Temple, Bahrain | https://en.wikipedia.org/wiki/Shrinathji_Temple,_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-54-shrinathji-temple-bahrain.md |
+
+## Gap-fill subjects 55-57
+| 55 | Sikh congregations and community kitchens in Bahrain | Religion in Bahrain | https://en.wikipedia.org/wiki/Religion_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-55-sikh-congregations-community-kitchens-bahrain.md |
+| 56 | Protestant mission schools and medical work in Manama | American Mission Hospital | https://en.wikipedia.org/wiki/American_Mission_Hospital | CC BY-SA | Wikipedia | | | | sources/gap-56-protestant-mission-schools-medical-work-manama.md |
+| 57 | Orthodox Christian migrant congregations in Bahrain | Christianity in Bahrain | https://en.wikipedia.org/wiki/Christianity_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-57-orthodox-christian-migrant-congregations-bahrain.md |
