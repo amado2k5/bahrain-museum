@@ -125,3 +125,8 @@
 | 76 | Arabic inscriptions at the Al Khamis Mosque | مسجد الخميص | https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B5 | CC BY-SA (Wikipedia text) | ar.wikipedia.org | | | | sources/gap-76-khamis-mosque-arabic-inscriptions.md |
 | 77 | Persian correspondence of Manama merchants | Not found | Not found | Not found | | | | |
 | 78 | Gujarati account books in Bahrain's pearl trade | Not found | Not found | Not found | | | | |
+
+## Gap-fill subjects 79-81
+| 79 | Bahrani Arabic in Sitra and the northern villages | Baharna | https://en.wikipedia.org/wiki/Baharna | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-79-baharna-bahrani-arabic-sitra.md |
+| 80 | Sunni urban Arabic in Muharraq and Manama | Bahraini Gulf Arabic | https://en.wikipedia.org/wiki/Bahraini_Gulf_Arabic | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-80-bahraini-gulf-arabic.md |
+| 81 | Ajam family language transmission in Bahrain | Achomi language | https://en.wikipedia.org/wiki/Achomi_language | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-81-achomi-language-bahrain-ajam.md |
