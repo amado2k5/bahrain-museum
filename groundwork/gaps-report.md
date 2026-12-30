@@ -178,3 +178,6 @@
 | 109 | Women's associations and adult literacy in Manama | Women_in_Bahrain | https://en.wikipedia.org/wiki/Women_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-109-womens-associations-literacy-manama.md |
 | 110 | Stone tool scatters and the dating of early occupation in Bahrain | Al_Markh | https://en.wikipedia.org/wiki/Al_Markh | CC BY-SA | Wikipedia | | | | sources/gap-110-al-markh-stone-tools.md |
 | 111 | The stone platform and temple at Diraz | Diraz_Temple | https://en.wikipedia.org/wiki/Diraz_Temple | CC BY-SA | Wikipedia | | | | sources/gap-111-diraz-temple.md |
+| 112 | Settlement traces and the spring at Ain Umm al-Sujur | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
+| 113 | Ring mounds and cemetery boundaries at Wadi al-Sail | Dilmun Burial Mounds | https://en.wikipedia.org/wiki/Dilmun_Burial_Mounds | CC BY-SA | Wikipedia | | | | sources/gap-113-dilmun-burial-mounds.md |
+| 114 | Middle Dilmun administrative buildings at Qal'at al-Bahrain | Dilmun | https://pl.wikipedia.org/wiki/Dilmun | CC BY-SA | pl.wikipedia.org | | | | sources/gap-114-dilmun-pl.md |
