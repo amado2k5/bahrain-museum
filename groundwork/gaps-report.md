@@ -23,3 +23,6 @@
 | 13 | Sasanian administration and Christian communities | Bahrain | https://en.wikipedia.org/wiki/Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-13-sasanian-administration-christian-communities.md |
 | 14 | Safavid governors and local intermediaries | Safavid Bahrain | https://en.wikipedia.org/wiki/Safavid_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-14-safavid-governors-local-intermediaries.md |
 | 15 | Omani expeditions and authority on the islands | Bahrain | https://en.wikipedia.org/wiki/Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-15-omani-expeditions-authority-islands.md |
+| 16 | Nasr Al Madhkur and links to Bushehr | Bushehr | https://en.wikipedia.org/wiki/Bushehr | CC BY-SA | Wikipedia | | | | sources/gap-16-nasr-al-madhkur-bushehr.md |
+| 17 | Yagli-El and the royal inscriptions of Dilmun | Yagli-El | https://en.wikipedia.org/wiki/Yagli-El | CC BY-SA | Wikipedia | | | | sources/gap-17-yagli-el-dilmun.md |
+| 18 | Rimum and the debate over Dilmun royal lineages | Agarum (toponym) | https://en.wikipedia.org/wiki/Agarum%20(toponym) | CC BY-SA | Wikipedia | | | | sources/gap-18-rimum-agarum-dilmun.md |
