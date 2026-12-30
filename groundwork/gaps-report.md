@@ -153,3 +153,8 @@
 | 94 | Housing and recreation in the Awali oil camp | https://en.wikipedia.org/wiki/Awali | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-94-awali-oil-camp.md |
 | 95 | School journeys from the islands before modern bridges | Not found | Not found (hosts checked: en.wikipedia.org API, ar.wikipedia.org API) | Not found | | | | | |
 | 96 | Family moves to public housing in Isa Town | https://en.wikipedia.org/wiki/Isa_Town | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-96-isa-town-public-housing.md |
+
+## Gap-fill subjects 97-99
+| 97 | Commuting from Hamad Town to Manama | Hamad Town | https://en.wikipedia.org/wiki/Hamad_Town | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | /Volumes/LaCie/devin-harvest/bahrain/sources/gap-97-commuting-hamad-town-manama.md |
+| 98 | Shared accommodation and daily routines of migrant workers in Bahrain | Not found | Not found (hosts checked: en.wikipedia.org API) | Not found | | | | |
+| 99 | Evidence for women’s work in Dilmun textile production | دلمون | https://ar.wikipedia.org/wiki/دلمون | CC BY-SA (Wikipedia text) | ar.wikipedia.org | | | | /Volumes/LaCie/devin-harvest/bahrain/sources/gap-99-womens-work-dilmun-textile-production.md |
