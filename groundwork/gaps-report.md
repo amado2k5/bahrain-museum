@@ -34,3 +34,8 @@
 | 22 | Yusuf al-Bahrani and networks of religious scholarship | Yusuf al-Bahrani | https://en.wikipedia.org/wiki/Yusuf_al-Bahrani | CC BY-SA | Wikipedia | | | | sources/gap-22-yusuf-al-bahrani-religious-scholarship.md |
 | 23 | Ahmad al-Fatih and accounts of the transfer of power | Bahrain and its Dependencies | https://en.wikipedia.org/wiki/Bahrain_and_its_Dependencies | CC BY-SA | Wikipedia | | | | sources/gap-23-ahmad-al-fatih-transfer-of-power.md |
 | 24 | Salman bin Ahmad and governance from Riffa | Bahrain and its Dependencies | https://en.wikipedia.org/wiki/Bahrain_and_its_Dependencies | CC BY-SA | Wikipedia | | | | sources/gap-24-salman-bin-ahmad-riffa-governance.md |
+
+## Gap-fill subjects 25-27
+| 25 | Abdullah bin Ahmad and succession disputes | Abdullah bin Ahmad Al Khalifa | https://en.wikipedia.org/wiki/Abdullah_bin_Ahmad_Al_Khalifa | CC BY-SA | Wikipedia | | | | sources/gap-25-abdullah-bin-ahmad-succession-disputes.md |
+| 26 | Abdulrahman Al Bakir and nationalist politics | National Union Committee | https://en.wikipedia.org/wiki/National_Union_Committee | CC BY-SA | Wikipedia | | | | sources/gap-26-abdulrahman-al-bakir-nationalist-politics.md |
+| 27 | Abdulaziz Al Shamlan and constitutional demands | National Union Committee | https://en.wikipedia.org/wiki/National_Union_Committee | CC BY-SA | Wikipedia | | | | sources/gap-27-abdulaziz-al-shamlan-constitutional-demands.md |
