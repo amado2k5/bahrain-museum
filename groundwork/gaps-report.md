@@ -99,3 +99,8 @@
 | 61 | Sunni endowment records and mosque maintenance in Riffa | https://en.wikipedia.org/wiki/Waqf | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-61-sunni-endowment-records-riffa.md |
 | 62 | Mosque architecture and inscriptions at Al Khamis | https://en.wikipedia.org/wiki/Khamis_Mosque | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-62-khamis-mosque-architecture-inscriptions.md |
 | 63 | Qibla orientation and rebuilding phases in Bahrain's historic mosques | https://en.wikipedia.org/wiki/Qibla | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-63-qibla-orientation-rebuilding-phases.md |
+
+## Gap-fill subjects 64-66
+| 64 | Ramadan hospitality in the neighbourhoods of Manama | https://en.wikipedia.org/wiki/Ramadan | CC BY-SA (Wikipedia text) | Wikipedia | | | | | sources/gap-64-ramadan-hospitality-manama-neighbourhoods.md |
+| 65 | Eid prayer grounds and family visiting in Muharraq | https://en.wikipedia.org/wiki/Eid%20al-Fitr | CC BY-SA (Wikipedia text) | Wikipedia | | | | | sources/gap-65-eid-prayer-grounds-muharraq.md |
+| 66 | Bahraini Hajj journeys by sea to Jeddah | https://en.wikipedia.org/wiki/Hajj | CC BY-SA (Wikipedia text) | Wikipedia | | | | | sources/gap-66-bahraini-hajj-journeys-sea-jeddah.md |
