@@ -15,3 +15,8 @@
 | 7 | Portuguese fortifications and Indian Ocean commerce | https://en.wikipedia.org/wiki/Portuguese_invasion_of_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-7-portuguese-invasion-bahrain.md |
 | 8 | Eighteenth-century migration between Zubarah and Bahrain | https://en.wikipedia.org/wiki/Zubarah | CC BY-SA | Wikipedia | | | | sources/gap-8-zubarah-migration.md |
 | 9 | Wartime aviation and naval services | https://en.wikipedia.org/wiki/Bahrain_International_Airport | CC BY-SA | Wikipedia | | | | sources/gap-9-bahrain-airport-wartime.md |
+
+## Gap-fill subjects 10-12
+| 10 | Assyrian accounts of tribute from Dilmun | https://en.wikipedia.org/wiki/Dilmun | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-10-dilmun-assyrian-tribute.md |
+| 11 | Achaemenid links with the islands | https://en.wikipedia.org/wiki/Achaemenid_Empire | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-11-achaemenid-empire-bahrain.md |
+| 12 | Characene and Parthian connections with Tylos | https://en.wikipedia.org/wiki/Tylos | CC BY-SA (Wikipedia text) | Wikipedia | | | | sources/gap-12-tylos-charcene-parthian.md |
