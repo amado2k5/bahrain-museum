@@ -48,3 +48,9 @@
 | 31 | State Security Law and judicial safeguards | State Security Law in Bahrain | https://en.wikipedia.org/wiki/State_Security_Law_in_Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-31-state-security-law.md |
 | 32 | Not found (searches exhausted) | | | | | | | | |
 | 33 | Oil company dismissals and the uprising of March 1965 | March Intifada | https://en.wikipedia.org/wiki/March_Intifada | CC BY-SA | Wikipedia | | | | sources/gap-33-march-intifada.md |
+
+
+## Gap-fill subjects 34-36
+| 34 | Dissolution of the first National Assembly and emergency powers | National Assembly (Bahrain) | https://en.wikipedia.org/wiki/National%20Assembly%20%28Bahrain%29 | CC BY-SA | Wikipedia | | | | sources/gap-34-dissolution-first-national-assembly.md |
+| 35 | Demolition of religious sites and disputes over reconstruction | Human rights in Bahrain | https://en.wikipedia.org/wiki/Human%20rights%20in%20Bahrain | CC BY-SA | Wikipedia | | | | sources/gap-35-demolition-religious-sites.md |
+| 36 | Dismissals and reinstatement of workers after the protests | 2011 Bahraini uprising | https://en.wikipedia.org/wiki/2011%20Bahraini%20uprising | CC BY-SA | Wikipedia | | | | sources/gap-36-dismissals-reinstatement-workers.md |
