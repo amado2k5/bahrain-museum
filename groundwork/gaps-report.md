@@ -304,3 +304,8 @@
 | 178 | The Janabiya and Jasra approaches to the causeway | Janabiyah | https://en.wikipedia.org/wiki/Janabiyah | CC BY-SA | en.wikipedia.org | | | | sources/gap-178-janabiyah.md |
 | 179 | Hamad Town and the western burial landscape | Tumulus | https://en.wikipedia.org/wiki/Tumulus | CC BY-SA | en.wikipedia.org | | | | sources/gap-179-tumulus.md |
 | 180 | Awali and the oilfield settlements | Company town | https://en.wikipedia.org/wiki/Company_town | CC BY-SA | en.wikipedia.org | | | | sources/gap-180-company-town-awali.md |
+
+## Gap-fill subjects 181-182
+
+| 181 | The Isa Town and A'ali suburban corridor | Central Governorate, Bahrain | https://en.wikipedia.org/wiki/Central_Governorate,_Bahrain | CC BY-SA | en.wikipedia.org | | | | sources/gap-181-central-governorate-isa-town-aali.md |
+| 182 | Askar and Jaw on the eastern coast | Askar, Bahrain | https://en.wikipedia.org/wiki/Askar,_Bahrain | CC BY-SA | en.wikipedia.org | | | | sources/gap-182-askar-bahrain-eastern-coast.md |
