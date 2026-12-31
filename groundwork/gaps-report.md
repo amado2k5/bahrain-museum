@@ -258,3 +258,9 @@
 | 155 | Passenger steamers and mail routes between Basra and Bahrain | Basra | https://en.wikipedia.org/wiki/Basra | CC BY-SA | en.wikipedia.org | | | | sources/gap-155-passenger-steamers-mail-routes-basra-bahrain.md |
 | 156 | Oil shipments from Sitra terminal | Bahrain Petroleum Company | https://en.wikipedia.org/wiki/Bahrain_Petroleum_Company | CC BY-SA | en.wikipedia.org | | | | sources/gap-156-oil-shipments-sitra-terminal.md |
 
+
+## Gap-fill subjects 157-159
+
+| 157 | Commuting and family visits across the King Fahd Causeway | Saudi Arabia | https://en.wikipedia.org/wiki/Saudi_Arabia | CC BY-SA | en.wikipedia.org | | | | sources/gap-157-king-fahd-causeway-commuting.md |
+| 158 | The decline of flowing springs at Ain Adhari | Adhari Park | https://en.wikipedia.org/wiki/Adhari_Park | CC BY-SA | en.wikipedia.org | | | | sources/gap-158-ain-adhari-spring-decline.md |
+| 159 | Groundwater salinity and farming on the Budaiya coast | Date palm | https://en.wikipedia.org/wiki/Date_palm | CC BY-SA | en.wikipedia.org | | | | sources/gap-159-budaiya-groundwater-salinity-farming.md |
