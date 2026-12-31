@@ -227,3 +227,8 @@
 | 139 | Hamad Town and the preservation of archaeological sites | مدينة حمد | https://ar.wikipedia.org/wiki/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%AD%D9%85%D8%AF | CC BY-SA | ar.wikipedia.org | | | sources/gap-139-hamad-town-archaeology.md |
 | 140 | The dry dock and ship repair industry at Hidd | Arab Shipbuilding and Repair Yard Company | https://en.wikipedia.org/wiki/Arab_Shipbuilding_and_Repair_Yard_Company | CC BY-SA | en.wikipedia.org | | | sources/gap-140-asry-dry-dock-hidd.md |
 | 141 | The transformation of the Pearl Roundabout site | Pearl Roundabout | https://en.wikipedia.org/wiki/Pearl_Roundabout | CC BY-SA | en.wikipedia.org | | | sources/gap-141-pearl-roundabout-site.md |
+
+## Gap-fill subjects 142-144
+| 142 | Public access and coastal development at Bahrain Bay | Bahrain_Bay | https://en.wikipedia.org/wiki/Bahrain_Bay | CC BY-SA | en.wikipedia.org | | | | sources/gap-142-bahrain-bay.md |
+| 143 | New housing and shoreline change at Salman Town | Salman_Town | https://en.wikipedia.org/wiki/Salman_Town | CC BY-SA | en.wikipedia.org | | | | sources/gap-143-salman-town.md |
+| 144 | Neolithic sea crossings between Bahrain and eastern Arabia | Arabian_Peninsula | https://en.wikipedia.org/wiki/Arabian_Peninsula | CC BY-SA | en.wikipedia.org | | | | sources/gap-144-arabian-peninsula-neolithic.md |
