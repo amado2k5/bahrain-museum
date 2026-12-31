@@ -292,3 +292,9 @@
 | 172 | Historic Awali and Sitra photographs in oil company archives abroad | Energy in Bahrain | https://en.wikipedia.org/wiki/Energy_in_Bahrain | CC BY-SA | en.wikipedia.org | | | | sources/gap-172-historic-awali-sitra-photographs-oil-company-archives-abroad.md |
 | 173 | The Juffair peninsula and the southeastern approaches to Manama | Juffair | https://en.wikipedia.org/wiki/Juffair | CC BY-SA | en.wikipedia.org | | | | sources/gap-173-juffair-peninsula-southeastern-approaches-manama.md |
 | 174 | Busaiteen and the northern shore of Muharraq | Muharraq Island | https://en.wikipedia.org/wiki/Muharraq_Island | CC BY-SA | en.wikipedia.org | | | | sources/gap-174-busaiteen-northern-shore-muharraq.md |
+
+## Gap-fill subjects 175-177
+
+| 175 | The Amwaj and Diyar al-Muharraq reclamation areas | Amwaj Islands | https://en.wikipedia.org/wiki/Amwaj_Islands | CC BY-SA | en.wikipedia.org | | | | sources/gap-175-amwaj-diyar-al-muharraq-reclamation.md |
+| 176 | The palm belt from Bilad al-Qadim to Jidhafs | Agriculture in Bahrain | https://en.wikipedia.org/wiki/Agriculture_in_Bahrain | CC BY-SA | en.wikipedia.org | | | | sources/gap-176-agriculture-bahrain-palm-belt.md |
+| 177 | The villages of the Budaiya coastal corridor | Northern Governorate | https://en.wikipedia.org/wiki/Northern_Governorate | CC BY-SA | en.wikipedia.org | | | | sources/gap-177-northern-governorate-budaiya-corridor.md |
