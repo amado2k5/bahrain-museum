@@ -287,3 +287,8 @@
 | 169 | Tylos glass vessels with recorded Bahraini provenance abroad | Glass | https://en.wikipedia.org/wiki/Glass | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-169-tylos-glass-vessels-abroad.md |
 | 170 | Bahrain harbour charts held by British hydrographic archives | United Kingdom Hydrographic Office | https://en.wikipedia.org/wiki/United_Kingdom_Hydrographic_Office | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-170-bahrain-harbour-charts-uk-hydrographic-office.md |
 | 171 | Early Manama photographs in the India Office collections | India Office Records | https://en.wikipedia.org/wiki/India_Office_Records | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-171-early-manama-photographs-india-office-records.md |
+
+## Gap-fill subjects 172-174
+| 172 | Historic Awali and Sitra photographs in oil company archives abroad | Energy in Bahrain | https://en.wikipedia.org/wiki/Energy_in_Bahrain | CC BY-SA | en.wikipedia.org | | | | sources/gap-172-historic-awali-sitra-photographs-oil-company-archives-abroad.md |
+| 173 | The Juffair peninsula and the southeastern approaches to Manama | Juffair | https://en.wikipedia.org/wiki/Juffair | CC BY-SA | en.wikipedia.org | | | | sources/gap-173-juffair-peninsula-southeastern-approaches-manama.md |
+| 174 | Busaiteen and the northern shore of Muharraq | Muharraq Island | https://en.wikipedia.org/wiki/Muharraq_Island | CC BY-SA | en.wikipedia.org | | | | sources/gap-174-busaiteen-northern-shore-muharraq.md |
