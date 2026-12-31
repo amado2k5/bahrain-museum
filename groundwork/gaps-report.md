@@ -232,3 +232,8 @@
 | 142 | Public access and coastal development at Bahrain Bay | Bahrain_Bay | https://en.wikipedia.org/wiki/Bahrain_Bay | CC BY-SA | en.wikipedia.org | | | | sources/gap-142-bahrain-bay.md |
 | 143 | New housing and shoreline change at Salman Town | Salman_Town | https://en.wikipedia.org/wiki/Salman_Town | CC BY-SA | en.wikipedia.org | | | | sources/gap-143-salman-town.md |
 | 144 | Neolithic sea crossings between Bahrain and eastern Arabia | Arabian_Peninsula | https://en.wikipedia.org/wiki/Arabian_Peninsula | CC BY-SA | en.wikipedia.org | | | | sources/gap-144-arabian-peninsula-neolithic.md |
+
+## Gap-fill subjects 145-147
+| 145 | Indus trade and seals recovered in Bahrain | Meluhha | https://en.wikipedia.org/wiki/Meluhha | CC BY-SA | en.wikipedia.org | | | | sources/gap-145-meluhha-indus-trade.md |
+| 146 | Bronze Age links between Bahrain and Failaka | Failaka Island | https://en.wikipedia.org/wiki/Failaka_Island | CC BY-SA | en.wikipedia.org | | | | sources/gap-146-failaka-bronze-age.md |
+| 147 | Tylos in Greek accounts of Gulf navigation | Nearchus | https://en.wikipedia.org/wiki/Nearchus | CC BY-SA | en.wikipedia.org | | | | sources/gap-147-nearchus-gulf-navigation.md |
