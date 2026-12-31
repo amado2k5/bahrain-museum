@@ -251,3 +251,10 @@
 | 151 | Water transport between Bahrain Island and Muharraq before the bridge | Transport in Bahrain | https://en.wikipedia.org/wiki/Transport_in_Bahrain | CC BY-SA | en.wikipedia.org | | | | sources/gap-151-transport-in-bahrain.md |
 | 152 | Ferries and causeways connecting Sitra with Manama | سترة (البحرين) | https://ar.wikipedia.org/wiki/%D8%B3%D8%AA%D8%B1%D8%A9_(%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86) | CC BY-SA | ar.wikipedia.org | | | | sources/gap-152-sitra-ar.md |
 | 153 | Date and textile shipments between Manama and Bombay | Not found | Not found | Not found | | | | |
+
+## Gap-fill subjects 154-156
+
+| 154 | Bahrain's maritime connections with Zanzibar | Zanzibar | https://en.wikipedia.org/wiki/Zanzibar | CC BY-SA | en.wikipedia.org | | | | sources/gap-154-bahrain-maritime-connections-zanzibar.md |
+| 155 | Passenger steamers and mail routes between Basra and Bahrain | Basra | https://en.wikipedia.org/wiki/Basra | CC BY-SA | en.wikipedia.org | | | | sources/gap-155-passenger-steamers-mail-routes-basra-bahrain.md |
+| 156 | Oil shipments from Sitra terminal | Bahrain Petroleum Company | https://en.wikipedia.org/wiki/Bahrain_Petroleum_Company | CC BY-SA | en.wikipedia.org | | | | sources/gap-156-oil-shipments-sitra-terminal.md |
+
