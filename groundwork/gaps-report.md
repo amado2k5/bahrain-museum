@@ -264,3 +264,8 @@
 | 157 | Commuting and family visits across the King Fahd Causeway | Saudi Arabia | https://en.wikipedia.org/wiki/Saudi_Arabia | CC BY-SA | en.wikipedia.org | | | | sources/gap-157-king-fahd-causeway-commuting.md |
 | 158 | The decline of flowing springs at Ain Adhari | Adhari Park | https://en.wikipedia.org/wiki/Adhari_Park | CC BY-SA | en.wikipedia.org | | | | sources/gap-158-ain-adhari-spring-decline.md |
 | 159 | Groundwater salinity and farming on the Budaiya coast | Date palm | https://en.wikipedia.org/wiki/Date_palm | CC BY-SA | en.wikipedia.org | | | | sources/gap-159-budaiya-groundwater-salinity-farming.md |
+
+## Gap-fill subjects 160-162
+| 160 | Date palm varieties and irrigation in northern Bahrain | List of date cultivars | https://en.wikipedia.org/wiki/List_of_date_cultivars | CC BY-SA | en.wikipedia.org | | | | sources/gap-160-date-palm-varieties-irrigation-northern-bahrain.md |
+| 161 | Sea level changes around the ancient harbour of Qal'at al-Bahrain | Sea level rise | https://en.wikipedia.org/wiki/Sea_level_rise | CC BY-SA | en.wikipedia.org | | | | sources/gap-161-sea-level-changes-ancient-harbour-qalat-al-bahrain.md |
+| 162 | Coral bleaching and reef recovery around Fasht al-Adhm | Coral bleaching | https://en.wikipedia.org/wiki/Coral_bleaching | CC BY-SA | en.wikipedia.org | | | | sources/gap-162-coral-bleaching-reef-recovery-fasht-al-adhm.md |
