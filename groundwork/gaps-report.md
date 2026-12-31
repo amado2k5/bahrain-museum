@@ -281,3 +281,9 @@
 | 166 | Urban heat and shade in the historic lanes of Muharraq | Muhafazat al-Muharraq | https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%82 | CC BY-SA | ar.wikipedia.org | | | | sources/gap-166-al-muharraq-governorate-ar.md |
 | 167 | Danish expedition photographs and diaries of Barbar at Moesgaard Museum | Moesgaard Museum | https://en.wikipedia.org/wiki/Moesgaard_Museum | CC BY-SA | en.wikipedia.org | | | | sources/gap-167-moesgaard-museum.md |
 | 168 | Excavation records of Qal'at al-Bahrain held in France | Qal'at al-Bahrain | https://de.wikipedia.org/wiki/Qal'at_al-Bahrain | CC BY-SA | de.wikipedia.org | | | | sources/gap-168-qalat-al-bahrain-de.md |
+
+## Gap-fill subjects 169-171
+
+| 169 | Tylos glass vessels with recorded Bahraini provenance abroad | Glass | https://en.wikipedia.org/wiki/Glass | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-169-tylos-glass-vessels-abroad.md |
+| 170 | Bahrain harbour charts held by British hydrographic archives | United Kingdom Hydrographic Office | https://en.wikipedia.org/wiki/United_Kingdom_Hydrographic_Office | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-170-bahrain-harbour-charts-uk-hydrographic-office.md |
+| 171 | Early Manama photographs in the India Office collections | India Office Records | https://en.wikipedia.org/wiki/India_Office_Records | CC BY-SA (Wikipedia text) | en.wikipedia.org | | | | sources/gap-171-early-manama-photographs-india-office-records.md |
