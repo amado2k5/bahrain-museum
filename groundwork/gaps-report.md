@@ -269,3 +269,9 @@
 | 160 | Date palm varieties and irrigation in northern Bahrain | List of date cultivars | https://en.wikipedia.org/wiki/List_of_date_cultivars | CC BY-SA | en.wikipedia.org | | | | sources/gap-160-date-palm-varieties-irrigation-northern-bahrain.md |
 | 161 | Sea level changes around the ancient harbour of Qal'at al-Bahrain | Sea level rise | https://en.wikipedia.org/wiki/Sea_level_rise | CC BY-SA | en.wikipedia.org | | | | sources/gap-161-sea-level-changes-ancient-harbour-qalat-al-bahrain.md |
 | 162 | Coral bleaching and reef recovery around Fasht al-Adhm | Coral bleaching | https://en.wikipedia.org/wiki/Coral_bleaching | CC BY-SA | en.wikipedia.org | | | | sources/gap-162-coral-bleaching-reef-recovery-fasht-al-adhm.md |
+
+## Gap-fill subjects 163-165
+
+| 163 | Turtle sightings and protection in Bahrain's coastal waters | Hawksbill_sea_turtle | https://en.wikipedia.org/wiki/Hawksbill_sea_turtle | CC BY-SA | en.wikipedia.org | | | | sources/gap-163-turtle-sightings-protection-bahrain-coastal-waters.md |
+| 164 | Desert plants and grazing at Al Areen | Al_Areen_Wildlife_Park | https://en.wikipedia.org/wiki/Al_Areen_Wildlife_Park | CC BY-SA | en.wikipedia.org | | | | sources/gap-164-desert-plants-grazing-al-areen.md |
+| 165 | The Tree of Life and proposed sources of groundwater | Tree_of_Life_(Bahrain) | https://en.wikipedia.org/wiki/Tree_of_Life_%28Bahrain%29 | CC BY-SA | en.wikipedia.org | | | | sources/gap-165-tree-of-life-groundwater-sources.md |
