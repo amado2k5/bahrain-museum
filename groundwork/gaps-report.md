@@ -275,3 +275,9 @@
 | 163 | Turtle sightings and protection in Bahrain's coastal waters | Hawksbill_sea_turtle | https://en.wikipedia.org/wiki/Hawksbill_sea_turtle | CC BY-SA | en.wikipedia.org | | | | sources/gap-163-turtle-sightings-protection-bahrain-coastal-waters.md |
 | 164 | Desert plants and grazing at Al Areen | Al_Areen_Wildlife_Park | https://en.wikipedia.org/wiki/Al_Areen_Wildlife_Park | CC BY-SA | en.wikipedia.org | | | | sources/gap-164-desert-plants-grazing-al-areen.md |
 | 165 | The Tree of Life and proposed sources of groundwater | Tree_of_Life_(Bahrain) | https://en.wikipedia.org/wiki/Tree_of_Life_%28Bahrain%29 | CC BY-SA | en.wikipedia.org | | | | sources/gap-165-tree-of-life-groundwater-sources.md |
+
+## Gap-fill subjects 166-168
+
+| 166 | Urban heat and shade in the historic lanes of Muharraq | Muhafazat al-Muharraq | https://ar.wikipedia.org/wiki/%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9_%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%82 | CC BY-SA | ar.wikipedia.org | | | | sources/gap-166-al-muharraq-governorate-ar.md |
+| 167 | Danish expedition photographs and diaries of Barbar at Moesgaard Museum | Moesgaard Museum | https://en.wikipedia.org/wiki/Moesgaard_Museum | CC BY-SA | en.wikipedia.org | | | | sources/gap-167-moesgaard-museum.md |
+| 168 | Excavation records of Qal'at al-Bahrain held in France | Qal'at al-Bahrain | https://de.wikipedia.org/wiki/Qal'at_al-Bahrain | CC BY-SA | de.wikipedia.org | | | | sources/gap-168-qalat-al-bahrain-de.md |
