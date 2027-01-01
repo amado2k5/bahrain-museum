@@ -1,0 +1,40 @@
+{
+  "about": "Provisional governorates from the 2017 boundary layer. The current legal extent requires separate review.",
+  "unit_key": "unit",
+  "levels": [
+    {
+      "kind": "country",
+      "rank": 5
+    },
+    {
+      "kind": "governorate",
+      "rank": 4
+    }
+  ],
+  "units": [
+    {
+      "unit": "46075475B93510634474911",
+      "kind": "governorate",
+      "name": "Northern Governorate",
+      "record": "place/governorate-northern"
+    },
+    {
+      "unit": "46075475B435983987357",
+      "kind": "governorate",
+      "name": "Southern Governorate",
+      "record": "place/governorate-southern"
+    },
+    {
+      "unit": "46075475B55467070984053",
+      "kind": "governorate",
+      "name": "Capital Governorate",
+      "record": "place/governorate-capital"
+    },
+    {
+      "unit": "46075475B51781384290981",
+      "kind": "governorate",
+      "name": "Muharraq Governorate",
+      "record": "place/governorate-muharraq"
+    }
+  ]
+}

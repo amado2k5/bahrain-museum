@@ -31,12 +31,12 @@ jobs:
             echo 'Missing museum.json or nonempty records. Build and deploy are blocked.' >> "$GITHUB_STEP_SUMMARY"
             exit 1
           fi
-          jq -e '.country.slug == "bahrain" and .engine.ref == "v0.1.8" and .engine.sha == "add8358468b90c8e2ef9468c1e9e2886413ed806"' museum.json >/dev/null
+          jq -e '.country.slug == "bahrain" and .engine.ref == "v0.1.11" and .engine.sha == "e0439121e74ee3e30c52e66d9de1601118557866"' museum.json >/dev/null
           test -f site/museum.ts
           echo 'ready=true' >> "$GITHUB_OUTPUT"
   validate:
     needs: inputs
     if: ${{ needs.inputs.outputs.ready == 'true' }}
-    uses: amado2k5/museum-engine/.github/workflows/validate.yml@v0.1.8
+    uses: amado2k5/museum-engine/.github/workflows/validate.yml@v0.1.11
     with:
       country: bahrain

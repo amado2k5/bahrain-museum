@@ -1,0 +1,24 @@
+{
+  "about": "Local study graph.",
+  "steps": [
+    {
+      "name": "Study records",
+      "where": {
+        "cls": [
+          "state",
+          "person",
+          "event",
+          "monument",
+          "object",
+          "place",
+          "route",
+          "holder"
+        ]
+      }
+    }
+  ],
+  "never": [
+    "media",
+    "source"
+  ]
+}

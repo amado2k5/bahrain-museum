@@ -1,0 +1,10 @@
+{
+  "kind.event.conquest": "capture by force",
+  "kind.event.conquest.plural": "captures by force",
+  "kind.event.massacre": "killing of a group of people",
+  "kind.event.massacre.plural": "killings of groups of people",
+  "kind.event.occupation": "period of military control",
+  "kind.event.occupation.plural": "periods of military control",
+  "kind.event.revolution": "overthrow of a political order",
+  "kind.event.revolution.plural": "overthrows of political orders"
+}

@@ -34,7 +34,7 @@ jobs:
             if [[ "$DRY_RUN" != true || "$CHECK_CONNECTION" != true ]]; then exit 1; fi
             exit 0
           fi
-          jq -e '.country.slug == "bahrain" and .engine.ref == "v0.1.8" and .engine.sha == "add8358468b90c8e2ef9468c1e9e2886413ed806"' museum.json >/dev/null
+          jq -e '.country.slug == "bahrain" and .engine.ref == "v0.1.11" and .engine.sha == "e0439121e74ee3e30c52e66d9de1601118557866"' museum.json >/dev/null
           echo 'ready=true' >> "$GITHUB_OUTPUT"
   connection:
     name: Check Neo4j without writing
@@ -52,7 +52,7 @@ jobs:
     name: Run the engine graph plan or sync
     needs: [preflight, connection]
     if: ${{ always() && needs.preflight.result == 'success' && needs.preflight.outputs.ready == 'true' && (needs.connection.result == 'success' || (!inputs.check_connection && needs.connection.result == 'skipped')) }}
-    uses: amado2k5/museum-engine/.github/workflows/neo4j-sync.yml@v0.1.8
+    uses: amado2k5/museum-engine/.github/workflows/neo4j-sync.yml@v0.1.11
     with:
       country: bahrain
       dry_run: ${{ inputs.dry_run }}

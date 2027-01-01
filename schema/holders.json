@@ -1,0 +1,15 @@
+{
+  "about": "Holding institution for IOR/R/15/2/132.",
+  "holders": [
+    {
+      "id": "holder/british-library",
+      "kind": "archive",
+      "label": "British Library",
+      "short": "British Library",
+      "city": "London",
+      "country": "United Kingdom",
+      "url": "https://www.bl.uk/",
+      "source": "source/bh-archive"
+    }
+  ]
+}

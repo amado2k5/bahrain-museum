@@ -1,0 +1,87 @@
+{
+  "faces": [
+    {
+      "family": "Newsreader",
+      "file": "newsreader/newsreader-extra-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "newsreader/LICENSE",
+      "subsets": [],
+      "sha256": "f72d9bf3888eba33e5fcd33d3b0f2caf4eeb233c3eb0238ced2aada4c4d8e03b"
+    },
+    {
+      "family": "Newsreader",
+      "file": "newsreader/newsreader-latin-ext-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "newsreader/LICENSE",
+      "subsets": [],
+      "sha256": "b2c66b0a0c784a7d95757267cef052945bc5ecee31ab3d3803a5ad691d7652eb"
+    },
+    {
+      "family": "Newsreader",
+      "file": "newsreader/newsreader-latin-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "newsreader/LICENSE",
+      "subsets": [],
+      "sha256": "ab04c10b0e29c43718e3e4b524225898dcfed4cbdd8da7bfa51eb7974cc1f7c8"
+    },
+    {
+      "family": "Figtree",
+      "file": "figtree/figtree-extra-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "figtree/LICENSE",
+      "subsets": [],
+      "sha256": "f088078ed35029a94cb624f309862937f40fc5cfdbe2f4b7b82cafb9c6c8455b"
+    },
+    {
+      "family": "Figtree",
+      "file": "figtree/figtree-latin-ext-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "figtree/LICENSE",
+      "subsets": [],
+      "sha256": "c2aa339461a01c98b919402669a98b1ecf2ff7afb7ed5dfc9deb2fbabae287d3"
+    },
+    {
+      "family": "Figtree",
+      "file": "figtree/figtree-latin-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "figtree/LICENSE",
+      "subsets": [],
+      "sha256": "29b016c45e93baf927a7538aa5a7e21d58fec6ab264f0489a5303b95505908c3"
+    },
+    {
+      "family": "Almarai",
+      "file": "almarai/almarai-extra-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "almarai/LICENSE",
+      "subsets": [],
+      "sha256": "076ef81bc2a70a76ad6b4bb6bc2e9e22951e2fd91bce828d0abb27d14326ba3c"
+    },
+    {
+      "family": "Almarai",
+      "file": "almarai/almarai-arabic-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "almarai/LICENSE",
+      "subsets": [
+        "arab"
+      ],
+      "sha256": "9845277781961900a2216811ff3260f9284ec7420a2f8c1f49a63fd9916ee2ae"
+    },
+    {
+      "family": "Almarai",
+      "file": "almarai/almarai-latin-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "almarai/LICENSE",
+      "subsets": [],
+      "sha256": "7887d3f8b71b3c7bb6d8938ffa634949f66c48e8cbe4e004c6b1ce516ee13938"
+    }
+  ]
+}
