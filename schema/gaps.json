@@ -1,0 +1,9 @@
+{
+  "about": "High-profile places in the Bahrain study, matched to existing records through their published geographic or heritage identifiers. The inventory covers the two city points and the archaeological site. Extend it against the full country extract before ingest.",
+  "subjects": [
+    ["Q12826612", "Manama", "place/manama", "The city record cites GeoNames 290340, the same identifier as Wikidata Q12826612."],
+    ["Q270500", "Al-Muharraq", "place/muharraq", "The city record cites GeoNames 290332, the same identifier as Wikidata Q270500."],
+    ["Q740104", "Qal’at al Bahrain", "monument/qalat-al-bahrain", "The archaeological site record cites UNESCO World Heritage listing 1192, which Wikidata Q740104 identifies."]
+  ],
+  "left": []
+}

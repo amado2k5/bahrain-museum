@@ -1,0 +1,40 @@
+{
+  "about": "A path through the pearl records.",
+  "guides": [
+    {
+      "words": [
+        "Pearling",
+        "Oyster beds"
+      ],
+      "title": "Two pearls and a shore",
+      "to": [
+        "story/two-pearls",
+        "route/pearling",
+        "object/pearl-18",
+        "object/pearl-9"
+      ]
+    }
+  ],
+  "first": [
+    {
+      "words": [
+        "Pearling",
+        "Oyster beds"
+      ],
+      "to": [
+        "story/two-pearls"
+      ]
+    }
+  ],
+  "typed": [
+    [
+      "Pearling",
+      "/story/two-pearls/"
+    ]
+  ],
+  "start": {
+    "people": {
+      "person/jacques-cartier": 1911
+    }
+  }
+}

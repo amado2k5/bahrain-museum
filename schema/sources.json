@@ -1,0 +1,337 @@
+{
+  "about": "Source records for the Bahrain study.",
+  "sources": [
+    {
+      "id": "source/bh-heritage",
+      "url": "https://whc.unesco.org/en/list/1364/",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "UNESCO · Pearling, Testimony of an Island Economy",
+      "desc": "Short description and outstanding universal value",
+      "publisher": "UNESCO"
+    },
+    {
+      "id": "source/bh-trail",
+      "url": "https://www.mdpi.com/2071-1050/13/12/6629",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "Naseeb, Lee and Choi · Bahrain’s Pearling Trail",
+      "desc": "Sustainability 13 (2021), 6629 · figures 1–2 and discussion of Bu Mahir",
+      "publisher": "MDPI",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-pearls",
+      "url": "https://www.danat.bh/news/sanad-pearl/",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "DANAT · Sanad’s Pearl",
+      "desc": "Opening description and certificate discussion",
+      "publisher": "DANAT"
+    },
+    {
+      "id": "source/bh-manama",
+      "url": "https://www.geonames.org/290340",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Manama",
+      "desc": "290340 · Coordinates",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-muharraq",
+      "url": "https://www.geonames.org/290332",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Al Muharraq",
+      "desc": "290332 · Coordinates",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-archive",
+      "url": "https://www.qdl.qa/en/archive/81055/vdc_100023321595.0x000023",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "Qatar Digital Library · Reforms in Pearling and Boat Registration",
+      "desc": "British Library · IOR/R/15/2/132 · folio 10r, image 34 of 434",
+      "publisher": "Qatar Digital Library"
+    },
+    {
+      "id": "source/bh-independence",
+      "url": "https://history.state.gov/countries/bahrain",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "Office of the Historian · Bahrain",
+      "desc": "Recognition and opening of the embassy in Manama, 1971",
+      "publisher": "Office of the Historian"
+    },
+    {
+      "id": "source/bh-harbour",
+      "url": "https://whc.unesco.org/en/list/1192/",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "UNESCO · Qal’at al-Bahrain",
+      "desc": "Brief synthesis · northern coast and occupation from about 2300 BCE",
+      "publisher": "UNESCO"
+    },
+    {
+      "id": "source/bh-profile",
+      "url": "https://www.qdl.qa/en/historical-profile-bahrain",
+      "kind": "reference",
+      "lic": "read-only",
+      "label": "Qatar Digital Library · Historical Profile: Bahrain",
+      "desc": "8 August 2014 · Paragraph on the Al Khalifa family",
+      "publisher": "Qatar Digital Library"
+    },
+    {
+      "id": "source/bh-governorates",
+      "label": "Bahrain · Decree-Law 56 of 2014",
+      "url": "https://www.lloc.gov.bh/Legislation/HTM/L5614",
+      "lic": "read-only",
+      "publisher": "Legislation and Legal Opinion Commission",
+      "desc": "Article 1 lists four governorates.",
+      "kind": "reference"
+    },
+    {
+      "id": "source/bh-adm1",
+      "label": "geoBoundaries · Bahrain ADM1, 2017",
+      "url": "https://www.geoboundaries.org/data/snapshots/64c2d8ecd0fe8481558ab931dbeeb8a5f74353ee79406e3b10576d22fb4e03ed/gbOpen/BHR/ADM1/geoBoundaries-BHR-ADM1.geojson",
+      "lic": "odbl",
+      "publisher": "geoBoundaries",
+      "desc": "OpenStreetMap contributors and Wambacher · ODbL 1.0.",
+      "kind": "reference"
+    },
+    {
+      "id": "source/bh-treaty-1971",
+      "label": "United Nations Treaty Series · Bahrain and the United Kingdom",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20814/v814.pdf#page=46",
+      "publisher": "United Nations",
+      "desc": "Volume 814, No. 11586, p. 30, clauses 1–2 and footnote 1"
+    },
+    {
+      "id": "source/bh-diraz",
+      "url": "https://www.geonames.org/290385/ad-diraz.html",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Diraz",
+      "desc": "290385 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-samahij",
+      "url": "https://www.geonames.org/290123/samahij.html",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Samahij",
+      "desc": "290123 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-bilad-al-qadim",
+      "url": "https://www.geonames.org/290282/bilad-al-qadim.html",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Bilad al-Qadim",
+      "desc": "290282 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-aali",
+      "url": "https://www.geonames.org/290354/-ali.html",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Aali",
+      "desc": "290354 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-jidhafs",
+      "url": "https://www.geonames.org/290215/jidd-hafs.html",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Jidhafs",
+      "desc": "290215 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-karbabad",
+      "url": "https://www.geonames.org/290204/karbabad.html",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Karbabad",
+      "desc": "290204 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-arad",
+      "url": "https://www.geonames.org/290316/arad.html",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Arad",
+      "desc": "290316 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-saar",
+      "url": "https://www.geonames.org/290118/sar.html",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Saar",
+      "desc": "290118 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-isa-town",
+      "url": "https://www.geonames.org/290187",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Isa Town",
+      "desc": "290187 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-riffa",
+      "url": "https://www.geonames.org/385038",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Riffa",
+      "desc": "385038 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-al-hidd",
+      "url": "https://www.geonames.org/290363",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Al Hidd",
+      "desc": "290363 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-barbar",
+      "url": "https://www.geonames.org/290286",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Barbar",
+      "desc": "290286 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-al-dair",
+      "url": "https://www.geonames.org/290386",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Al Dair",
+      "desc": "290386 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-hamad-town",
+      "url": "https://www.geonames.org/290247/madinat-hamad.html",
+      "kind": "reference",
+      "lic": "cc-by",
+      "label": "GeoNames · Hamad Town",
+      "desc": "290247 · Coordinates and names",
+      "publisher": "GeoNames",
+      "terms": "CC BY 4.0"
+    },
+    {
+      "id": "source/bh-path-al-ghus-house",
+      "kind": "reference",
+      "label": "Pearling Path · Al Ghus House",
+      "lic": "read-only",
+      "url": "https://pearlingpath.bh/en/location/al-ghu%E1%B9%A3-house/",
+      "publisher": "Bahrain Authority for Culture and Antiquities",
+      "desc": "Pearling Path building description"
+    },
+    {
+      "id": "source/bh-path-badr-ghulum-and-turabi-houses",
+      "kind": "reference",
+      "label": "Pearling Path · Badr Ghulum and Turabi Houses",
+      "lic": "read-only",
+      "url": "https://pearlingpath.bh/en/location/badr-ghulum-and-turabi-houses/",
+      "publisher": "Bahrain Authority for Culture and Antiquities",
+      "desc": "Pearling Path building description"
+    },
+    {
+      "id": "source/bh-path-al-jalahma-house",
+      "kind": "reference",
+      "label": "Pearling Path · Al-Jalahma House",
+      "lic": "read-only",
+      "url": "https://pearlingpath.bh/en/location/al-jalahma-house/",
+      "publisher": "Bahrain Authority for Culture and Antiquities",
+      "desc": "Pearling Path building description"
+    },
+    {
+      "id": "source/bh-path-al-alawi-house",
+      "kind": "reference",
+      "label": "Pearling Path · Al Alawi House",
+      "lic": "read-only",
+      "url": "https://pearlingpath.bh/en/location/al-alawi-house/",
+      "publisher": "Bahrain Authority for Culture and Antiquities",
+      "desc": "Pearling Path building description"
+    },
+    {
+      "id": "source/bh-path-fakhro-house",
+      "kind": "reference",
+      "label": "Pearling Path · Fakhro House",
+      "lic": "read-only",
+      "url": "https://pearlingpath.bh/en/location/fakhro-house/",
+      "publisher": "Bahrain Authority for Culture and Antiquities",
+      "desc": "Pearling Path building description"
+    },
+    {
+      "id": "source/bh-path-murad-house",
+      "kind": "reference",
+      "label": "Pearling Path · Murad House",
+      "lic": "read-only",
+      "url": "https://pearlingpath.bh/en/location/murad-house/",
+      "publisher": "Bahrain Authority for Culture and Antiquities",
+      "desc": "Pearling Path building description"
+    },
+    {
+      "id": "source/bh-abu-said-al-jannabi",
+      "kind": "reference",
+      "label": "Wilferd Madelung · Jannabi, Abu Said",
+      "url": "https://www.iranicaonline.org/articles/abu-said-jannabi-hasan-b/",
+      "lic": "read-only",
+      "publisher": "Wilferd Madelung",
+      "desc": "Encyclopaedia Iranica · opening paragraph and the passage on Owal"
+    },
+    {
+      "id": "source/bh-muqrin-ibn-zamil",
+      "kind": "reference",
+      "label": "Dejanirah Couto · The Portuguese campaign against Bahrain",
+      "url": "https://www.persee.fr/doc/topoi_1764-0733_2017_act_15_1_3015?pageId=T16_318",
+      "lic": "read-only",
+      "publisher": "Dejanirah Couto",
+      "desc": "Topoi · opening account of the expedition and the fortress"
+    },
+    {
+      "id": "source/bh-yusuf-al-bahrani",
+      "kind": "reference",
+      "label": "Yusuf al-Bahrani · Autobiography",
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/interpreting-the-self-autobiography-in-the-arabic-literary-tradition.html",
+      "lic": "read-only",
+      "publisher": "Yusuf al-Bahrani",
+      "desc": "Interpreting the Self · The Autobiography of Yusuf al-Bahrani, pp. 217–220"
+    }
+  ]
+}

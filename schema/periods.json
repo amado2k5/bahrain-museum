@@ -1,0 +1,23 @@
+{
+  "about": "A provisional chapter with an open end.",
+  "first_sure_year": 1,
+  "first_dated_year": 1,
+  "words": [],
+  "chapters": [
+    {
+      "n": 1,
+      "id": "period/independence",
+      "label": "Bahrain since 1971",
+      "long": "The United States recognised the State of Bahrain on 15 August 1971. The American embassy opened in Manama on 21 September.",
+      "start": 1971,
+      "end": null,
+      "src": {
+        "start": {
+          "label": "Office of the Historian · Bahrain",
+          "authority": "https://history.state.gov/countries/bahrain",
+          "note": "Recognition and opening of the embassy in Manama, 1971"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "about": "From the Shore, a history museum of Bahrain in preparation.",
+  "country": {
+    "slug": "bahrain",
+    "name": "Bahrain",
+    "wikidata": "Q398",
+    "iso": "BH"
+  },
+  "engine": {
+    "ref": "v0.1.11",
+    "sha": "e0439121e74ee3e30c52e66d9de1601118557866"
+  },
+  "lang": "en",
+  "title": "From the Shore",
+  "short_title": "Bahrain",
+  "tagline": "Oyster beds, harbours and the streets of Muharraq.",
+  "themes": {
+    "dark": "Ink",
+    "light": "Paper"
+  },
+  "scripts": [
+    {
+      "id": "arab",
+      "lang": "ar"
+    }
+  ],
+  "map": {
+    "frame": [
+      50.4,
+      25.8,
+      50.8,
+      26.4
+    ],
+    "known": {
+      "north_of": [
+        "place/muharraq",
+        "place/manama"
+      ],
+      "east_of": [
+        "place/muharraq",
+        "place/manama"
+      ]
+    }
+  },
+  "floors": {
+    "connections": 2,
+    "same_point": 1,
+    "chapter_words": 10,
+    "chapter_citations": 1,
+    "chapter_pages": 3,
+    "cornerstone_accounts": 0.1,
+    "major_accounts": 0,
+    "stories": 1,
+    "guides": 1,
+    "start_people": 1,
+    "typed_queries": 1,
+    "min_nodes": 40,
+    "min_pages": 103,
+    "max_writes": 452
+  },
+  "budgets": {
+    "scripts": 50000,
+    "fonts": 200000
+  },
+  "opening": {
+    "state": "filling",
+    "since": "2027-01-01",
+    "decided_by": "the founder",
+    "robots": "closed"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "v": 1,
+  "families": {
+    "about": "/about/",
+    "event": "/event/",
+    "holder": "/holder/",
+    "monument": "/monument/",
+    "object": "/object/",
+    "person": "/person/",
+    "place": "/place/",
+    "route": "/route/",
+    "source": "/source/",
+    "state": "/state/",
+    "story": "/story/",
+    "years": "/years/",
+    "soundings": "/soundings/"
+  },
+  "search": [
+    "/search/index.json",
+    "/search/guides.json"
+  ],
+  "atlas": false,
+  "media": false,
+  "texts": {
+    "index": "/search/text/index.json",
+    "word": "embassy"
+  },
+  "graph": {
+    "record": "object/pearling-file"
+  }
+}

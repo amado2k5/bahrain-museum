@@ -1,0 +1,26 @@
+{
+  "families": {
+    "about": "/about/volunteer/",
+    "method": "/about/",
+    "age": "/years/independence/",
+    "age-index": "/years/",
+    "by-name": "/soundings/object/",
+    "home": "/",
+    "map": "/map/",
+    "pair": "/cross-reference/",
+    "record": "/object/pearl-18/",
+    "search": "/search/",
+    "person": "/person/yusuf-al-bahrani/",
+    "state": "/state/al-khalifa/"
+  },
+  "scripted": [
+    {
+      "fills": "search",
+      "page": "/search/#q=Manama",
+      "empty": "/search/#q=zzzznomatch",
+      "service": "search",
+      "ready": "#find-status[data-ready=\"true\"]",
+      "region": "#find-status"
+    }
+  ]
+}
